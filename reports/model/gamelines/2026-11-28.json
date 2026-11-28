@@ -17,7 +17,15 @@
    "spread": "CHA -5.5",
    "provider": "Draft Kings",
    "at": "2026-11-28T05:33:53.131Z"
-  }
+  },
+  "close": {
+   "total": 212.5,
+   "spread": "CHA -6.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-28T22:05:43.332Z"
+  },
+  "closeMinsBeforeTip": 54,
+  "closeFinal": false
  },
  "401910048": {
   "label": "IND @ CHI",

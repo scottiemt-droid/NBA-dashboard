@@ -1,0 +1,983 @@
+{
+  "401910046|4566434|reb": {
+    "name": "Franz Wagner",
+    "open": {
+      "line": 6.5,
+      "books": 3,
+      "proj": 7.31,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4566434|tpm": {
+    "name": "Franz Wagner",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.41,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4066320|reb": {
+    "name": "Desmond Bane",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 3.06,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4066320|tpm": {
+    "name": "Desmond Bane",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 3.85,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4712849|reb": {
+    "name": "Anthony Black",
+    "open": {
+      "line": 4.5,
+      "books": 3,
+      "proj": 4.93,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4712849|tpm": {
+    "name": "Anthony Black",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.68,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4277847|reb": {
+    "name": "Wendell Carter Jr.",
+    "open": {
+      "line": 8.5,
+      "books": 3,
+      "proj": 8.94,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4702382|reb": {
+    "name": "Tristan da Silva",
+    "open": {
+      "line": 3.5,
+      "books": 2,
+      "proj": 4,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4702382|tpm": {
+    "name": "Tristan da Silva",
+    "open": {
+      "line": 2.5,
+      "books": 2,
+      "proj": 2.84,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4432165|reb": {
+    "name": "Jalen Suggs",
+    "open": {
+      "line": 4.5,
+      "books": 3,
+      "proj": 4.8,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4432165|tpm": {
+    "name": "Jalen Suggs",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.56,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|5174563|reb": {
+    "name": "Kyshawn George",
+    "open": {
+      "line": 4.5,
+      "books": 3,
+      "proj": 4.5,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|5174563|tpm": {
+    "name": "Kyshawn George",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 3.02,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|5142718|reb": {
+    "name": "AJ Dybantsa",
+    "open": {
+      "line": 7.5,
+      "books": 3,
+      "proj": 7.62,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|5142718|tpm": {
+    "name": "AJ Dybantsa",
+    "open": {
+      "line": 1.5,
+      "books": 2,
+      "proj": 0.95,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|6583|reb": {
+    "name": "Anthony Davis",
+    "open": {
+      "line": 10.5,
+      "books": 3,
+      "proj": 9.41,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|6583|tpm": {
+    "name": "Anthony Davis",
+    "open": {
+      "line": 0.5,
+      "books": 2,
+      "proj": 0.84,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4277905|reb": {
+    "name": "Trae Young",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.62,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|4277905|tpm": {
+    "name": "Trae Young",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 2.18,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|5160992|reb": {
+    "name": "Alex Sarr",
+    "open": {
+      "line": 6.5,
+      "books": 3,
+      "proj": 5.7,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|5160992|tpm": {
+    "name": "Alex Sarr",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.25,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910046|5104155|reb": {
+    "name": "Bilal Coulibaly",
+    "open": {
+      "line": 3.5,
+      "books": 2,
+      "proj": 4.19,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|3064514|pts": {
+    "name": "Julius Randle",
+    "open": {
+      "line": 19.5,
+      "books": 3,
+      "proj": 20.49,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|3064514|tpm": {
+    "name": "Julius Randle",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.4,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4278104|pts": {
+    "name": "Michael Porter Jr.",
+    "open": {
+      "line": 18.5,
+      "books": 3,
+      "proj": 16.96,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4278104|tpm": {
+    "name": "Michael Porter Jr.",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.47,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4432194|pts": {
+    "name": "Day'Ron Sharpe",
+    "open": {
+      "line": 8.5,
+      "books": 3,
+      "proj": 8.1,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|5107173|pts": {
+    "name": "Danny Wolf",
+    "open": {
+      "line": 7.5,
+      "books": 3,
+      "proj": 9.42,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|5107173|tpm": {
+    "name": "Danny Wolf",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.71,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4396971|pts": {
+    "name": "Naz Reid",
+    "open": {
+      "line": 19.5,
+      "books": 3,
+      "proj": 19.5,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4396971|tpm": {
+    "name": "Naz Reid",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.66,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4433249|pts": {
+    "name": "Moussa Diabate",
+    "open": {
+      "line": 9.5,
+      "books": 3,
+      "proj": 10.87,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4433287|pts": {
+    "name": "Brandon Miller",
+    "open": {
+      "line": 21.5,
+      "books": 3,
+      "proj": 20.31,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4433287|tpm": {
+    "name": "Brandon Miller",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 3.17,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4602025|pts": {
+    "name": "Sion James",
+    "open": {
+      "line": 5.5,
+      "books": 3,
+      "proj": 7.91,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4395651|pts": {
+    "name": "Coby White",
+    "open": {
+      "line": 17.5,
+      "books": 3,
+      "proj": 14.51,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910047|4395651|tpm": {
+    "name": "Coby White",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 1.61,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4711294|pts": {
+    "name": "Matas Buzelis",
+    "open": {
+      "line": 18.5,
+      "books": 3,
+      "proj": 16.67,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4711294|reb": {
+    "name": "Matas Buzelis",
+    "open": {
+      "line": 5.5,
+      "books": 3,
+      "proj": 6.58,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4432822|pts": {
+    "name": "Isaac Okoro",
+    "open": {
+      "line": 10.5,
+      "books": 3,
+      "proj": 9.54,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4432822|reb": {
+    "name": "Isaac Okoro",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 3.04,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4871145|pts": {
+    "name": "Josh Giddey",
+    "open": {
+      "line": 12.5,
+      "books": 3,
+      "proj": 13.38,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4871145|reb": {
+    "name": "Josh Giddey",
+    "open": {
+      "line": 7.5,
+      "books": 3,
+      "proj": 8.1,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4397189|pts": {
+    "name": "Jalen Smith",
+    "open": {
+      "line": 15.5,
+      "books": 3,
+      "proj": 13.48,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4397189|reb": {
+    "name": "Jalen Smith",
+    "open": {
+      "line": 7.5,
+      "books": 3,
+      "proj": 8.7,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|2990984|pts": {
+    "name": "Buddy Hield",
+    "open": {
+      "line": 14.5,
+      "books": 3,
+      "proj": 17.09,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|2990984|reb": {
+    "name": "Buddy Hield",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 4.66,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4278067|pts": {
+    "name": "Nic Claxton",
+    "open": {
+      "line": 8.5,
+      "books": 3,
+      "proj": 9.04,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4278067|reb": {
+    "name": "Nic Claxton",
+    "open": {
+      "line": 5.5,
+      "books": 3,
+      "proj": 4.73,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4395626|pts": {
+    "name": "Tre Jones",
+    "open": {
+      "line": 12.5,
+      "books": 3,
+      "proj": 11.15,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4395626|reb": {
+    "name": "Tre Jones",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 1.98,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4395712|pts": {
+    "name": "Andrew Nembhard",
+    "open": {
+      "line": 15.5,
+      "books": 3,
+      "proj": 15.13,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4395712|reb": {
+    "name": "Andrew Nembhard",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.74,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|3149673|pts": {
+    "name": "Pascal Siakam",
+    "open": {
+      "line": 22.5,
+      "books": 3,
+      "proj": 22.24,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|3149673|reb": {
+    "name": "Pascal Siakam",
+    "open": {
+      "line": 6.5,
+      "books": 3,
+      "proj": 5.44,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4396909|pts": {
+    "name": "Aaron Nesmith",
+    "open": {
+      "line": 13.5,
+      "books": 1,
+      "proj": 10.25,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4017837|pts": {
+    "name": "Ivica Zubac",
+    "open": {
+      "line": 13.5,
+      "books": 2,
+      "proj": 11.96,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|4017837|reb": {
+    "name": "Ivica Zubac",
+    "open": {
+      "line": 10.5,
+      "books": 2,
+      "proj": 10.67,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|3133603|pts": {
+    "name": "Kelly Oubre Jr.",
+    "open": {
+      "line": 13.5,
+      "books": 2,
+      "proj": 13,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910048|3133603|reb": {
+    "name": "Kelly Oubre Jr.",
+    "open": {
+      "line": 4.5,
+      "books": 2,
+      "proj": 4.28,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4395725|reb": {
+    "name": "Tyler Herro",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 4.16,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4395725|ast": {
+    "name": "Tyler Herro",
+    "open": {
+      "line": 4.5,
+      "books": 3,
+      "proj": 4.49,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|3134907|reb": {
+    "name": "Kyle Kuzma",
+    "open": {
+      "line": 4.5,
+      "books": 3,
+      "proj": 3.8,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|3134907|ast": {
+    "name": "Kyle Kuzma",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 1.76,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4432848|reb": {
+    "name": "Jaime Jaquez Jr.",
+    "open": {
+      "line": 4.5,
+      "books": 3,
+      "proj": 4.17,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4432848|ast": {
+    "name": "Jaime Jaquez Jr.",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.58,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|3133628|reb": {
+    "name": "Myles Turner",
+    "open": {
+      "line": 5.5,
+      "books": 2,
+      "proj": 6.81,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|3133628|ast": {
+    "name": "Myles Turner",
+    "open": {
+      "line": 1.5,
+      "books": 1,
+      "proj": 2.44,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4591725|reb": {
+    "name": "Ryan Rollins",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 4.13,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4591725|ast": {
+    "name": "Ryan Rollins",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 3.61,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4278073|reb": {
+    "name": "Shai Gilgeous-Alexander",
+    "open": {
+      "line": 4.5,
+      "books": 3,
+      "proj": 3.95,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4278073|ast": {
+    "name": "Shai Gilgeous-Alexander",
+    "open": {
+      "line": 5.5,
+      "books": 3,
+      "proj": 5.59,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4683778|reb": {
+    "name": "Jared McCain",
+    "open": {
+      "line": 2.5,
+      "books": 2,
+      "proj": 3.47,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4683778|ast": {
+    "name": "Jared McCain",
+    "open": {
+      "line": 1.5,
+      "books": 1,
+      "proj": 1.58,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4900671|reb": {
+    "name": "Ajay Mitchell",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 3.5,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4900671|ast": {
+    "name": "Ajay Mitchell",
+    "open": {
+      "line": 3.5,
+      "books": 3,
+      "proj": 3.24,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4222252|reb": {
+    "name": "Isaiah Hartenstein",
+    "open": {
+      "line": 11.5,
+      "books": 3,
+      "proj": 12.99,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|4222252|ast": {
+    "name": "Isaiah Hartenstein",
+    "open": {
+      "line": 4.5,
+      "books": 3,
+      "proj": 4.48,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|3133626|reb": {
+    "name": "Kenrich Williams",
+    "open": {
+      "line": 5.5,
+      "books": 3,
+      "proj": 4.95,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|3133626|ast": {
+    "name": "Kenrich Williams",
+    "open": {
+      "line": 1.5,
+      "books": 2,
+      "proj": 2.1,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|5241364|reb": {
+    "name": "Bennett Stirtz",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.77,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|5241364|ast": {
+    "name": "Bennett Stirtz",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.53,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|2991350|reb": {
+    "name": "Alex Caruso",
+    "open": {
+      "line": 3.5,
+      "books": 2,
+      "proj": 2.97,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910049|2991350|ast": {
+    "name": "Alex Caruso",
+    "open": {
+      "line": 2.5,
+      "books": 2,
+      "proj": 2.42,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|3202|pts": {
+    "name": "Kevin Durant",
+    "open": {
+      "line": 20.5,
+      "books": 3,
+      "proj": 19.77,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|3202|tpm": {
+    "name": "Kevin Durant",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.71,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4684740|pts": {
+    "name": "Amen Thompson",
+    "open": {
+      "line": 15.5,
+      "books": 3,
+      "proj": 14.25,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4684740|tpm": {
+    "name": "Amen Thompson",
+    "open": {
+      "line": 0.5,
+      "books": 1,
+      "proj": 0.31,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4432639|pts": {
+    "name": "Jabari Smith Jr.",
+    "open": {
+      "line": 13.5,
+      "books": 3,
+      "proj": 12.71,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4432639|tpm": {
+    "name": "Jabari Smith Jr.",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.68,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|2991230|pts": {
+    "name": "Fred VanVleet",
+    "open": {
+      "line": 12.5,
+      "books": 3,
+      "proj": 11.84,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|2991230|tpm": {
+    "name": "Fred VanVleet",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.39,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4871144|pts": {
+    "name": "Alperen Sengun",
+    "open": {
+      "line": 20.5,
+      "books": 3,
+      "proj": 17.5,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4871144|tpm": {
+    "name": "Alperen Sengun",
+    "open": {
+      "line": 0.5,
+      "books": 2,
+      "proj": 0.71,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4433192|pts": {
+    "name": "Tari Eason",
+    "open": {
+      "line": 9.5,
+      "books": 2,
+      "proj": 9.81,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4433192|tpm": {
+    "name": "Tari Eason",
+    "open": {
+      "line": 0.5,
+      "books": 1,
+      "proj": 1.06,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|2990992|pts": {
+    "name": "Marcus Smart",
+    "open": {
+      "line": 5.5,
+      "books": 2,
+      "proj": 6.28,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|2990992|tpm": {
+    "name": "Marcus Smart",
+    "open": {
+      "line": 1.5,
+      "books": 2,
+      "proj": 1.33,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4711272|pts": {
+    "name": "Reed Sheppard",
+    "open": {
+      "line": 7.5,
+      "books": 2,
+      "proj": 8.24,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4711272|tpm": {
+    "name": "Reed Sheppard",
+    "open": {
+      "line": 1.5,
+      "books": 1,
+      "proj": 1.71,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|5124612|pts": {
+    "name": "VJ Edgecombe",
+    "open": {
+      "line": 16.5,
+      "books": 3,
+      "proj": 13.13,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|5124612|tpm": {
+    "name": "VJ Edgecombe",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.58,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4431678|pts": {
+    "name": "Tyrese Maxey",
+    "open": {
+      "line": 27.5,
+      "books": 3,
+      "proj": 23.68,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4431678|tpm": {
+    "name": "Tyrese Maxey",
+    "open": {
+      "line": 2.5,
+      "books": 3,
+      "proj": 2.47,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|2581018|pts": {
+    "name": "Kentavious Caldwell-Pope",
+    "open": {
+      "line": 7.5,
+      "books": 3,
+      "proj": 6.83,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|2581018|tpm": {
+    "name": "Kentavious Caldwell-Pope",
+    "open": {
+      "line": 1.5,
+      "books": 3,
+      "proj": 1.64,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4351851|pts": {
+    "name": "Anfernee Simons",
+    "open": {
+      "line": 14.5,
+      "books": 2,
+      "proj": 14.08,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4351851|tpm": {
+    "name": "Anfernee Simons",
+    "open": {
+      "line": 2.5,
+      "books": 2,
+      "proj": 3.07,
+      "at": "2026-11-28 09:28"
+    }
+  },
+  "401910050|4432446|pts": {
+    "name": "Jabari Walker",
+    "open": {
+      "line": 9.5,
+      "books": 3,
+      "proj": 8.91,
+      "at": "2026-11-28 09:28"
+    }
+  }
+}

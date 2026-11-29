@@ -43,7 +43,15 @@
    "spread": "PHX -4.5",
    "provider": "Draft Kings",
    "at": "2026-11-29T13:49:15.189Z"
-  }
+  },
+  "close": {
+   "total": 221.5,
+   "spread": "PHX -4.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T21:18:03.343Z"
+  },
+  "closeMinsBeforeTip": 42,
+  "closeFinal": false
  },
  "401910054": {
   "label": "MIA @ CLE",

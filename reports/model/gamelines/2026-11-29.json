@@ -1,0 +1,102 @@
+{
+ "401910051": {
+  "label": "LAL @ MEM",
+  "tip": "2026-11-29T21:00Z",
+  "open": {
+   "total": 229.5,
+   "spread": "LAL -4.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ },
+ "401910052": {
+  "label": "BOS @ SA",
+  "tip": "2026-11-29T21:00Z",
+  "open": {
+   "total": 213.5,
+   "spread": "SA -4.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ },
+ "401910053": {
+  "label": "PHX @ UTAH",
+  "tip": "2026-11-29T22:00Z",
+  "open": {
+   "total": 222.5,
+   "spread": "PHX -4.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ },
+ "401910054": {
+  "label": "MIA @ CLE",
+  "tip": "2026-11-29T20:30Z",
+  "open": {
+   "total": 240.5,
+   "spread": "MIA -1.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.188Z"
+  }
+ },
+ "401910055": {
+  "label": "ORL @ DET",
+  "tip": "2026-11-29T23:00Z",
+  "open": {
+   "total": 207.5,
+   "spread": "DET -4.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ },
+ "401910056": {
+  "label": "ATL @ NY",
+  "tip": "2026-11-29T23:00Z",
+  "open": {
+   "total": 217.5,
+   "spread": "NY -5.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ },
+ "401910057": {
+  "label": "DEN @ TOR",
+  "tip": "2026-11-29T23:00Z",
+  "open": {
+   "total": 223.5,
+   "spread": "DEN -3.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ },
+ "401910058": {
+  "label": "NO @ POR",
+  "tip": "2026-11-29T23:00Z",
+  "open": {
+   "total": 229.5,
+   "spread": "POR -10.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ },
+ "401910059": {
+  "label": "LAC @ GS",
+  "tip": "2026-11-30T01:30Z",
+  "open": {
+   "total": 215.5,
+   "spread": "GS -2.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ },
+ "401910060": {
+  "label": "MIN @ SAC",
+  "tip": "2026-11-30T02:00Z",
+  "open": {
+   "total": 220.5,
+   "spread": "MIN -8.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T13:49:15.189Z"
+  }
+ }
+}

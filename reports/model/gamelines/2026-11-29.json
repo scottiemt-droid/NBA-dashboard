@@ -71,7 +71,15 @@
    "spread": "DET -4.5",
    "provider": "Draft Kings",
    "at": "2026-11-29T13:49:15.189Z"
-  }
+  },
+  "close": {
+   "total": 206.5,
+   "spread": "DET -3.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T22:06:38.292Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910056": {
   "label": "ATL @ NY",
@@ -81,7 +89,15 @@
    "spread": "NY -5.5",
    "provider": "Draft Kings",
    "at": "2026-11-29T13:49:15.189Z"
-  }
+  },
+  "close": {
+   "total": 217.5,
+   "spread": "NY -5.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T22:06:38.292Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910057": {
   "label": "DEN @ TOR",
@@ -91,7 +107,15 @@
    "spread": "DEN -3.5",
    "provider": "Draft Kings",
    "at": "2026-11-29T13:49:15.189Z"
-  }
+  },
+  "close": {
+   "total": 224.5,
+   "spread": "DEN -2.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T22:06:38.292Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910058": {
   "label": "NO @ POR",
@@ -101,7 +125,15 @@
    "spread": "POR -10.5",
    "provider": "Draft Kings",
    "at": "2026-11-29T13:49:15.189Z"
-  }
+  },
+  "close": {
+   "total": 229.5,
+   "spread": "POR -12.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T22:06:38.292Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910059": {
   "label": "LAC @ GS",

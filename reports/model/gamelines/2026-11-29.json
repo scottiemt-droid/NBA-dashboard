@@ -7,7 +7,15 @@
    "spread": "LAL -4.5",
    "provider": "Draft Kings",
    "at": "2026-11-29T13:49:15.189Z"
-  }
+  },
+  "close": {
+   "total": 229.5,
+   "spread": "LAL -4.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T20:40:48.105Z"
+  },
+  "closeMinsBeforeTip": 19,
+  "closeFinal": true
  },
  "401910052": {
   "label": "BOS @ SA",
@@ -17,7 +25,15 @@
    "spread": "SA -4.5",
    "provider": "Draft Kings",
    "at": "2026-11-29T13:49:15.189Z"
-  }
+  },
+  "close": {
+   "total": 215.5,
+   "spread": "SA -3.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-29T20:40:48.105Z"
+  },
+  "closeMinsBeforeTip": 19,
+  "closeFinal": true
  },
  "401910053": {
   "label": "PHX @ UTAH",

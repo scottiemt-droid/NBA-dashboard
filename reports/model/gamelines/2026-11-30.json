@@ -58,5 +58,15 @@
    "provider": "DraftKings",
    "at": "2026-11-30T05:12:24.185Z"
   }
+ },
+ "401910067": {
+  "label": "NO @ SAC",
+  "tip": "2026-12-01T03:00Z",
+  "open": {
+   "total": 227.5,
+   "spread": "NO -2.5",
+   "provider": "Draft Kings",
+   "at": "2026-11-30T16:57:58.874Z"
+  }
  }
 }

@@ -196,5 +196,11 @@
     "file": "1540-t-15.html",
     "label": "15:40 ET — T-15 re-check",
     "summary": "82 cleared, parlay"
+  },
+  {
+    "date": "2026-11-30",
+    "file": "1158-morning.html",
+    "label": "11:58 ET — Morning scan (flags only)",
+    "summary": "51 flagged, parlay"
   }
 ]

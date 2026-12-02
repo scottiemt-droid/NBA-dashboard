@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-02",
+  "runAt": "2026-12-02 14:15",
+  "phase": "morning",
+  "status": {
+    "board": {
+      "ok": true,
+      "detail": "11 games, 195 projected players, built from 311 completed box scores"
+    },
+    "odds": {
+      "ok": true,
+      "label": "",
+      "detail": "The Odds API, 15 NBA events listed"
+    },
+    "books": {
+      "FanDuel": {
+        "name": "FanDuel",
+        "games": 4
+      },
+      "DraftKings": {
+        "name": "DraftKings",
+        "games": 4
+      },
+      "BetMGM": {
+        "name": "BetMGM",
+        "games": 0
+      },
+      "Caesars": {
+        "name": "Caesars",
+        "games": 0
+      }
+    },
+    "quota": "485 credits remaining (used 15; 5 calls this run)",
+    "notes": [
+      "Budget mode (500-credit plan): 493 credits left, 30 days to reset → 16 credits/day; 0 already spent today. Morning = main lines for the board's flagged stats in its top-signal games; the 60-minute re-check is skipped; one 15-minute re-check pulls main + alt lines only for morning flags.",
+      "This run spent 8 credits."
+    ],
+    "oddsGames": 4
+  },
+  "weights": {
+    "vt": 30,
+    "l5": 40,
+    "op": 30
+  },
+  "ranked": [],
+  "held": [],
+  "parlay": null,
+  "gaps": [
+    "CHA @ BOS: scanned assists, rebounds (2 credits)",
+    "CHA @ BOS: no props from BetMGM, Caesars",
+    "MEM @ DET: scanned points, rebounds (2 credits)",
+    "MEM @ DET: no props from BetMGM, Caesars",
+    "SAC @ PHX: scanned points, assists (2 credits)",
+    "SAC @ PHX: no props from BetMGM, Caesars",
+    "LAL @ NO: scanned assists, points (2 credits)",
+    "LAL @ NO: no props from BetMGM, Caesars",
+    "ORL @ DAL: not scanned — would cost up to 2 credits, 0 left in today's morning budget (board signal score 9)",
+    "MIN @ LAC: not scanned — would cost up to 2 credits, 0 left in today's morning budget (board signal score 9)",
+    "DEN @ PHI: not scanned — would cost up to 2 credits, 0 left in today's morning budget (board signal score 8)",
+    "BKN @ OKC: not scanned — would cost up to 2 credits, 0 left in today's morning budget (board signal score 8)",
+    "IND @ ATL: not scanned — would cost up to 2 credits, 0 left in today's morning budget (board signal score 8)",
+    "NY @ MIL: not scanned — would cost up to 2 credits, 0 left in today's morning budget (board signal score 4)",
+    "TOR @ SA: not scanned — would cost up to 2 credits, 0 left in today's morning budget (board signal score 4)",
+    "1 prop player(s) not in tonight's projected rotations (OUT, outside the 9-man rotation, or a name mismatch) — skipped: Maxime Raynaud (SAC @ PHX)"
+  ]
+}

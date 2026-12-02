@@ -1,0 +1,112 @@
+{
+ "401910076": {
+  "label": "MEM @ DET",
+  "tip": "2026-12-03T00:00Z",
+  "open": {
+   "total": 216.5,
+   "spread": "DET -7.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910077": {
+  "label": "DEN @ PHI",
+  "tip": "2026-12-03T00:00Z",
+  "open": {
+   "total": 226.5,
+   "spread": "DEN -6.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910078": {
+  "label": "CHA @ BOS",
+  "tip": "2026-12-03T00:30Z",
+  "open": {
+   "total": 206.5,
+   "spread": "BOS -11.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910079": {
+  "label": "ORL @ DAL",
+  "tip": "2026-12-03T01:00Z",
+  "open": {
+   "total": 218.5,
+   "spread": "DAL -1.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910080": {
+  "label": "NY @ MIL",
+  "tip": "2026-12-03T01:00Z",
+  "open": {
+   "total": 221.5,
+   "spread": "NY -8.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910081": {
+  "label": "LAL @ NO",
+  "tip": "2026-12-03T01:00Z",
+  "open": {
+   "total": 228.5,
+   "spread": "LAL -8.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910082": {
+  "label": "BKN @ OKC",
+  "tip": "2026-12-03T01:00Z",
+  "open": {
+   "total": 221.5,
+   "spread": "OKC -11.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910083": {
+  "label": "SAC @ PHX",
+  "tip": "2026-12-03T02:00Z",
+  "open": {
+   "total": 224.5,
+   "spread": "PHX -10.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910084": {
+  "label": "MIN @ LAC",
+  "tip": "2026-12-03T03:30Z",
+  "open": {
+   "total": 216.5,
+   "spread": "MIN -5.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910085": {
+  "label": "IND @ ATL",
+  "tip": "2026-12-03T01:00Z",
+  "open": {
+   "total": 230.5,
+   "spread": "ATL -6.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ },
+ "401910088": {
+  "label": "TOR @ SA",
+  "tip": "2026-12-03T01:00Z",
+  "open": {
+   "total": 215.5,
+   "spread": "SA -13.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-02T10:58:55.998Z"
+  }
+ }
+}

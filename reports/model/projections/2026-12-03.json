@@ -1,0 +1,3713 @@
+{
+ "date": "2026-12-03",
+ "at": "2026-12-03T15:08:17.684Z",
+ "weights": {
+  "vt": 30,
+  "l5": 40,
+  "op": 30
+ },
+ "boxScores": 322,
+ "games": [
+  {
+   "gid": "401910086",
+   "label": "WSH @ MIA",
+   "tip": "2026-12-04T00:30Z",
+   "modelTotal": 230.53,
+   "modelMargin": 7.98,
+   "pace": 103.04,
+   "paceSource": "market",
+   "marketAtSnapshot": {
+    "total": 232.5,
+    "spread": "MIA -10.5"
+   }
+  },
+  {
+   "gid": "401910087",
+   "label": "CLE @ CHI",
+   "tip": "2026-12-04T01:00Z",
+   "modelTotal": 238.42,
+   "modelMargin": -0.6,
+   "pace": 103.17,
+   "paceSource": "market",
+   "marketAtSnapshot": {
+    "total": 236.5,
+    "spread": "CLE -3.5"
+   }
+  },
+  {
+   "gid": "401910089",
+   "label": "UTAH @ POR",
+   "tip": "2026-12-04T03:00Z",
+   "modelTotal": 222.95,
+   "modelMargin": 11.07,
+   "pace": 102.69,
+   "paceSource": "market",
+   "marketAtSnapshot": {
+    "total": 224.5,
+    "spread": "POR -10.5"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "gid": "401910086",
+   "pid": "4278053",
+   "name": "Davion Mitchell",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 36.43,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 35.68
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 14.82,
+    "reb": 3.78,
+    "ast": 8.68,
+    "tpm": 1.96,
+    "stl": 1.11,
+    "blk": 0.25,
+    "fga": 10.9,
+    "tpa": 4.41,
+    "fta": 2.41
+   },
+   "inputs": {
+    "vt": {
+     "pts": 13.07,
+     "reb": 6.34,
+     "ast": 8.21,
+     "tpm": 1.99,
+     "stl": 1.12,
+     "blk": 0,
+     "fga": 10.44,
+     "tpa": 4.48,
+     "fta": 0.75
+    },
+    "l5": {
+     "pts": 15.77,
+     "reb": 2.57,
+     "ast": 8.39,
+     "tpm": 2.06,
+     "stl": 1.16,
+     "blk": 0.41,
+     "fga": 11.11,
+     "tpa": 4.63,
+     "fta": 3.3
+    },
+    "op": {
+     "pts": 15.28,
+     "reb": 2.84,
+     "ast": 9.55,
+     "tpm": 1.8,
+     "stl": 1.04,
+     "blk": 0.28,
+     "fga": 11.07,
+     "tpa": 4.04,
+     "fta": 2.9
+    }
+   },
+   "n": {
+    "vt": 4,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "4066261",
+   "name": "Bam Adebayo",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 35.18,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 34.43
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 22.19,
+    "reb": 9.39,
+    "ast": 4.37,
+    "tpm": 1.57,
+    "stl": 1.83,
+    "blk": 0.74,
+    "fga": 14.57,
+    "tpa": 4.8,
+    "fta": 8.56
+   },
+   "inputs": {
+    "vt": {
+     "pts": 31.41,
+     "reb": 10.28,
+     "ast": 5.45,
+     "tpm": 2.95,
+     "stl": 2.1,
+     "blk": 0.84,
+     "fga": 20.35,
+     "tpa": 9.02,
+     "fta": 13
+    },
+    "l5": {
+     "pts": 18.65,
+     "reb": 8.92,
+     "ast": 3.9,
+     "tpm": 0.93,
+     "stl": 1.54,
+     "blk": 0.76,
+     "fga": 12.04,
+     "tpa": 2.84,
+     "fta": 7.24
+    },
+    "op": {
+     "pts": 17.69,
+     "reb": 9.14,
+     "ast": 3.91,
+     "tpm": 1.04,
+     "stl": 1.94,
+     "blk": 0.62,
+     "fga": 12.16,
+     "tpa": 3.18,
+     "fta": 5.86
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910086",
+   "pid": "3032977",
+   "name": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 32.47,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 31.72
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 27.54,
+    "reb": 12.99,
+    "ast": 4.85,
+    "tpm": 0.58,
+    "stl": 1.13,
+    "blk": 0.87,
+    "fga": 17.29,
+    "tpa": 1.81,
+    "fta": 8.98
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 28,
+     "reb": 12.85,
+     "ast": 4.85,
+     "tpm": 0.55,
+     "stl": 1.02,
+     "blk": 0.94,
+     "fga": 17.22,
+     "tpa": 1.72,
+     "fta": 9.78
+    },
+    "op": {
+     "pts": 26.94,
+     "reb": 13.17,
+     "ast": 4.86,
+     "tpm": 0.62,
+     "stl": 1.28,
+     "blk": 0.78,
+     "fga": 17.38,
+     "tpa": 1.93,
+     "fta": 7.92
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910086",
+   "pid": "4601025",
+   "name": "Pelle Larsson",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 28.8,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 28.05
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 13.54,
+    "reb": 2.98,
+    "ast": 3.58,
+    "tpm": 1.45,
+    "stl": 1.01,
+    "blk": 0.3,
+    "fga": 9.15,
+    "tpa": 3.54,
+    "fta": 3.65
+   },
+   "inputs": {
+    "vt": {
+     "pts": 18.91,
+     "reb": 3.34,
+     "ast": 4.09,
+     "tpm": 1.22,
+     "stl": 1.11,
+     "blk": 0.74,
+     "fga": 11.51,
+     "tpa": 2.97,
+     "fta": 7.06
+    },
+    "l5": {
+     "pts": 11.06,
+     "reb": 2.8,
+     "ast": 3.24,
+     "tpm": 1.52,
+     "stl": 0.98,
+     "blk": 0.13,
+     "fga": 8,
+     "tpa": 3.72,
+     "fta": 2.16
+    },
+    "op": {
+     "pts": 11.48,
+     "reb": 2.86,
+     "ast": 3.51,
+     "tpm": 1.58,
+     "stl": 0.94,
+     "blk": 0.09,
+     "fga": 8.32,
+     "tpa": 3.87,
+     "fta": 2.22
+    }
+   },
+   "n": {
+    "vt": 3,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910086",
+   "pid": "6475",
+   "name": "Klay Thompson",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 26.05,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 25.3
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 15.2,
+    "reb": 2.1,
+    "ast": 2.59,
+    "tpm": 3.74,
+    "stl": 0.62,
+    "blk": 0.65,
+    "fga": 11.98,
+    "tpa": 9.15,
+    "fta": 1.42
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 14.95,
+     "reb": 2.08,
+     "ast": 2.5,
+     "tpm": 3.67,
+     "stl": 0.63,
+     "blk": 0.76,
+     "fga": 11.78,
+     "tpa": 9,
+     "fta": 1.41
+    },
+    "op": {
+     "pts": 15.53,
+     "reb": 2.13,
+     "ast": 2.7,
+     "tpm": 3.82,
+     "stl": 0.61,
+     "blk": 0.5,
+     "fga": 12.24,
+     "tpa": 9.36,
+     "fta": 1.45
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910086",
+   "pid": "3059319",
+   "name": "Andrew Wiggins",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 24.1,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 24.1
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 9.64,
+    "reb": 3.39,
+    "ast": 2.09,
+    "tpm": 1.32,
+    "stl": 0.87,
+    "blk": 0.64,
+    "fga": 7.46,
+    "tpa": 3.98,
+    "fta": 2.05
+   },
+   "inputs": {
+    "vt": {
+     "pts": 12.39,
+     "reb": 4.99,
+     "ast": 3.32,
+     "tpm": 1.66,
+     "stl": 1.33,
+     "blk": 0.66,
+     "fga": 9.31,
+     "tpa": 4.99,
+     "fta": 2.99
+    },
+    "l5": {
+     "pts": 8.12,
+     "reb": 2.69,
+     "ast": 1.57,
+     "tpm": 1.1,
+     "stl": 0.69,
+     "blk": 0.67,
+     "fga": 6.33,
+     "tpa": 3.3,
+     "fta": 1.65
+    },
+    "op": {
+     "pts": 8.92,
+     "reb": 2.74,
+     "ast": 1.55,
+     "tpm": 1.29,
+     "stl": 0.65,
+     "blk": 0.59,
+     "fga": 7.11,
+     "tpa": 3.87,
+     "fta": 1.65
+    }
+   },
+   "n": {
+    "vt": 3,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "5107157",
+   "name": "Ryan Conwell",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 22.55,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 22.55
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 8.45,
+    "reb": 2.41,
+    "ast": 1.66,
+    "tpm": 1.71,
+    "stl": 0.98,
+    "blk": 0.09,
+    "fga": 7.31,
+    "tpa": 5.36,
+    "fta": 1.51
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 8.31,
+     "reb": 2.39,
+     "ast": 1.61,
+     "tpm": 1.68,
+     "stl": 1,
+     "blk": 0.1,
+     "fga": 7.18,
+     "tpa": 5.27,
+     "fta": 1.49
+    },
+    "op": {
+     "pts": 8.63,
+     "reb": 2.44,
+     "ast": 1.74,
+     "tpm": 1.75,
+     "stl": 0.96,
+     "blk": 0.07,
+     "fga": 7.47,
+     "tpa": 5.48,
+     "fta": 1.54
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910086",
+   "pid": "3064482",
+   "name": "Bobby Portis",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "PF",
+   "status": null,
+   "min": {
+    "recent": 17.71,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 17.71
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 7.46,
+    "reb": 5.35,
+    "ast": 0.93,
+    "tpm": 1.1,
+    "stl": 0.77,
+    "blk": 0.25,
+    "fga": 6.89,
+    "tpa": 3.56,
+    "fta": 0.89
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 7.4,
+     "reb": 5.18,
+     "ast": 0.87,
+     "tpm": 1.14,
+     "stl": 0.77,
+     "blk": 0.24,
+     "fga": 6.83,
+     "tpa": 3.67,
+     "fta": 0.91
+    },
+    "op": {
+     "pts": 7.53,
+     "reb": 5.59,
+     "ast": 1.01,
+     "tpm": 1.06,
+     "stl": 0.78,
+     "blk": 0.26,
+     "fga": 6.97,
+     "tpa": 3.41,
+     "fta": 0.86
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910086",
+   "pid": "3899664",
+   "name": "Simone Fontecchio",
+   "team": "MIA",
+   "opp": "WSH",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 11.88,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 11.88
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 5.06,
+    "reb": 2.39,
+    "ast": 0.9,
+    "tpm": 0.94,
+    "stl": 0.34,
+    "blk": 0.21,
+    "fga": 4.37,
+    "tpa": 2.95,
+    "fta": 0.87
+   },
+   "inputs": {
+    "vt": {
+     "pts": 4.82,
+     "reb": 2.17,
+     "ast": 1.36,
+     "tpm": 0.78,
+     "stl": 0.81,
+     "blk": 0,
+     "fga": 3.93,
+     "tpa": 2.44,
+     "fta": 1.08
+    },
+    "l5": {
+     "pts": 4.94,
+     "reb": 2.46,
+     "ast": 0.7,
+     "tpm": 0.94,
+     "stl": 0.14,
+     "blk": 0.31,
+     "fga": 4.32,
+     "tpa": 2.95,
+     "fta": 0.78
+    },
+    "op": {
+     "pts": 5.45,
+     "reb": 2.5,
+     "ast": 0.69,
+     "tpm": 1.1,
+     "stl": 0.13,
+     "blk": 0.28,
+     "fga": 4.86,
+     "tpa": 3.46,
+     "fta": 0.78
+    }
+   },
+   "n": {
+    "vt": 4,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "5142718",
+   "name": "AJ Dybantsa",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "PF",
+   "status": null,
+   "min": {
+    "recent": 35.61,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 34.86
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 17.32,
+    "reb": 8.08,
+    "ast": 4.32,
+    "tpm": 1.1,
+    "stl": 1.03,
+    "blk": 0.36,
+    "fga": 14.82,
+    "tpa": 3.59,
+    "fta": 4.77
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 17.9,
+     "reb": 7.76,
+     "ast": 4.09,
+     "tpm": 1.18,
+     "stl": 1.02,
+     "blk": 0.39,
+     "fga": 15.25,
+     "tpa": 3.85,
+     "fta": 5.04
+    },
+    "op": {
+     "pts": 16.54,
+     "reb": 8.5,
+     "ast": 4.63,
+     "tpm": 1,
+     "stl": 1.03,
+     "blk": 0.32,
+     "fga": 14.25,
+     "tpa": 3.24,
+     "fta": 4.42
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "6583",
+   "name": "Anthony Davis",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 35.1,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 34.35
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 25.44,
+    "reb": 10.62,
+    "ast": 2.25,
+    "tpm": 0.78,
+    "stl": 1.02,
+    "blk": 1.27,
+    "fga": 17.47,
+    "tpa": 2.3,
+    "fta": 6.92
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 26.59,
+     "reb": 10.76,
+     "ast": 2.52,
+     "tpm": 0.81,
+     "stl": 1.07,
+     "blk": 1.32,
+     "fga": 18.38,
+     "tpa": 2.41,
+     "fta": 7.07
+    },
+    "op": {
+     "pts": 23.9,
+     "reb": 10.44,
+     "ast": 1.89,
+     "tpm": 0.73,
+     "stl": 0.95,
+     "blk": 1.2,
+     "fga": 16.27,
+     "tpa": 2.16,
+     "fta": 6.71
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "5174563",
+   "name": "Kyshawn George",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 34.32,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 33.57
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 18.12,
+    "reb": 5.68,
+    "ast": 4.26,
+    "tpm": 2.93,
+    "stl": 0.94,
+    "blk": 1.25,
+    "fga": 14.64,
+    "tpa": 7.36,
+    "fta": 2.35
+   },
+   "inputs": {
+    "vt": {
+     "pts": 17.43,
+     "reb": 7.44,
+     "ast": 3.72,
+     "tpm": 3.26,
+     "stl": 0.74,
+     "blk": 1.49,
+     "fga": 14.51,
+     "tpa": 8.18,
+     "fta": 1.49
+    },
+    "l5": {
+     "pts": 17.97,
+     "reb": 5.04,
+     "ast": 4.17,
+     "tpm": 2.72,
+     "stl": 0.93,
+     "blk": 1.03,
+     "fga": 14.34,
+     "tpa": 6.83,
+     "fta": 2.66
+    },
+    "op": {
+     "pts": 19,
+     "reb": 4.76,
+     "ast": 4.93,
+     "tpm": 2.88,
+     "stl": 1.13,
+     "blk": 1.32,
+     "fga": 15.17,
+     "tpa": 7.25,
+     "fta": 2.81
+    }
+   },
+   "n": {
+    "vt": 4,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "4277905",
+   "name": "Trae Young",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 32.76,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 32.01
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 17.33,
+    "reb": 2.29,
+    "ast": 8.76,
+    "tpm": 2.53,
+    "stl": 1.69,
+    "blk": 0.03,
+    "fga": 11.84,
+    "tpa": 6.27,
+    "fta": 5.66
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 17.27,
+     "reb": 2.26,
+     "ast": 8.63,
+     "tpm": 2.53,
+     "stl": 1.66,
+     "blk": 0.03,
+     "fga": 11.9,
+     "tpa": 6.28,
+     "fta": 5.54
+    },
+    "op": {
+     "pts": 17.39,
+     "reb": 2.33,
+     "ast": 8.94,
+     "tpm": 2.52,
+     "stl": 1.72,
+     "blk": 0.03,
+     "fga": 11.76,
+     "tpa": 6.25,
+     "fta": 5.82
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "5160992",
+   "name": "Alex Sarr",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 25.35,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 24.6
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 12.01,
+    "reb": 5.85,
+    "ast": 1.67,
+    "tpm": 1.44,
+    "stl": 0.61,
+    "blk": 1.05,
+    "fga": 9.12,
+    "tpa": 3.63,
+    "fta": 1.6
+   },
+   "inputs": {
+    "vt": {
+     "pts": 18.56,
+     "reb": 7.09,
+     "ast": 3.44,
+     "tpm": 1.8,
+     "stl": 0.64,
+     "blk": 0.86,
+     "fga": 14.39,
+     "tpa": 4.51,
+     "fta": 1.93
+    },
+    "l5": {
+     "pts": 9.65,
+     "reb": 5.38,
+     "ast": 1.02,
+     "tpm": 1.35,
+     "stl": 0.62,
+     "blk": 1.18,
+     "fga": 7.21,
+     "tpa": 3.4,
+     "fta": 1.49
+    },
+    "op": {
+     "pts": 8.6,
+     "reb": 5.22,
+     "ast": 0.76,
+     "tpm": 1.21,
+     "stl": 0.55,
+     "blk": 1.06,
+     "fga": 6.38,
+     "tpa": 3.05,
+     "fta": 1.41
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "5104155",
+   "name": "Bilal Coulibaly",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 24.62,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 24.62
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 9.2,
+    "reb": 4.21,
+    "ast": 1.56,
+    "tpm": 1.09,
+    "stl": 0.72,
+    "blk": 0.83,
+    "fga": 7.11,
+    "tpa": 3.25,
+    "fta": 2.2
+   },
+   "inputs": {
+    "vt": {
+     "pts": 13.32,
+     "reb": 3.94,
+     "ast": 3.28,
+     "tpm": 0.73,
+     "stl": 1.09,
+     "blk": 1.09,
+     "fga": 9.41,
+     "tpa": 2.19,
+     "fta": 4.16
+    },
+    "l5": {
+     "pts": 7.29,
+     "reb": 4.25,
+     "ast": 0.81,
+     "tpm": 1.24,
+     "stl": 0.6,
+     "blk": 0.84,
+     "fga": 6.01,
+     "tpa": 3.68,
+     "fta": 1.32
+    },
+    "op": {
+     "pts": 7.64,
+     "reb": 4.42,
+     "ast": 0.85,
+     "tpm": 1.26,
+     "stl": 0.5,
+     "blk": 0.56,
+     "fga": 6.29,
+     "tpa": 3.75,
+     "fta": 1.4
+    }
+   },
+   "n": {
+    "vt": 4,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910086",
+   "pid": "6609",
+   "name": "Khris Middleton",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 17.26,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 17.26
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 6.05,
+    "reb": 2.12,
+    "ast": 1.67,
+    "tpm": 0.74,
+    "stl": 0.99,
+    "blk": 0,
+    "fga": 4.48,
+    "tpa": 1.8,
+    "fta": 1.43
+   },
+   "inputs": {
+    "vt": {
+     "pts": 9.82,
+     "reb": 2.32,
+     "ast": 2.32,
+     "tpm": 0.63,
+     "stl": 2.32,
+     "blk": 0,
+     "fga": 6.96,
+     "tpa": 1.55,
+     "fta": 3.09
+    },
+    "l5": {
+     "pts": 4.33,
+     "reb": 2.08,
+     "ast": 1.29,
+     "tpm": 0.76,
+     "stl": 0.38,
+     "blk": 0,
+     "fga": 3.34,
+     "tpa": 1.87,
+     "fta": 0.7
+    },
+    "op": {
+     "pts": 4.58,
+     "reb": 1.97,
+     "ast": 1.53,
+     "tpm": 0.81,
+     "stl": 0.46,
+     "blk": 0,
+     "fga": 3.53,
+     "tpa": 1.98,
+     "fta": 0.73
+    }
+   },
+   "n": {
+    "vt": 1,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910086",
+   "pid": "5238230",
+   "name": "Tre Johnson",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 14.8,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 14.8
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 6.42,
+    "reb": 1.69,
+    "ast": 0.78,
+    "tpm": 1.04,
+    "stl": 0.4,
+    "blk": 0.01,
+    "fga": 5.79,
+    "tpa": 3.6,
+    "fta": 1.22
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 6.29,
+     "reb": 1.66,
+     "ast": 0.76,
+     "tpm": 1.03,
+     "stl": 0.43,
+     "blk": 0.01,
+     "fga": 5.68,
+     "tpa": 3.57,
+     "fta": 1.19
+    },
+    "op": {
+     "pts": 6.6,
+     "reb": 1.73,
+     "ast": 0.8,
+     "tpm": 1.05,
+     "stl": 0.36,
+     "blk": 0.01,
+     "fga": 5.94,
+     "tpa": 3.65,
+     "fta": 1.26
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910086",
+   "pid": "4278129",
+   "name": "Deandre Ayton",
+   "team": "WSH",
+   "opp": "MIA",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 10.6,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 10.6
+   },
+   "pace": 1.03,
+   "paceSource": "market",
+   "proj": {
+    "pts": 2.06,
+    "reb": 3.32,
+    "ast": 0.5,
+    "tpm": 0,
+    "stl": 0.08,
+    "blk": 0.22,
+    "fga": 1.6,
+    "tpa": 0,
+    "fta": 0.32
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 2.16,
+     "reb": 3.36,
+     "ast": 0.56,
+     "tpm": 0,
+     "stl": 0.08,
+     "blk": 0.23,
+     "fga": 1.68,
+     "tpa": 0,
+     "fta": 0.33
+    },
+    "op": {
+     "pts": 1.93,
+     "reb": 3.26,
+     "ast": 0.42,
+     "tpm": 0,
+     "stl": 0.07,
+     "blk": 0.21,
+     "fga": 1.49,
+     "tpa": 0,
+     "fta": 0.31
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910087",
+   "pid": "4711294",
+   "name": "Matas Buzelis",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 31.67,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 31.67
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 18.45,
+    "reb": 4.99,
+    "ast": 1.18,
+    "tpm": 2.53,
+    "stl": 0.74,
+    "blk": 1,
+    "fga": 12.95,
+    "tpa": 6.52,
+    "fta": 4.04
+   },
+   "inputs": {
+    "vt": {
+     "pts": 17.98,
+     "reb": 4.29,
+     "ast": 0.43,
+     "tpm": 2.58,
+     "stl": 1.5,
+     "blk": 1.5,
+     "fga": 12.67,
+     "tpa": 6.66,
+     "fta": 3.86
+    },
+    "l5": {
+     "pts": 19.08,
+     "reb": 5.45,
+     "ast": 1.52,
+     "tpm": 2.54,
+     "stl": 0.45,
+     "blk": 0.83,
+     "fga": 13.34,
+     "tpa": 6.55,
+     "fta": 4.24
+    },
+    "op": {
+     "pts": 18.1,
+     "reb": 5.08,
+     "ast": 1.47,
+     "tpm": 2.46,
+     "stl": 0.38,
+     "blk": 0.73,
+     "fga": 12.72,
+     "tpa": 6.33,
+     "fta": 3.94
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4871145",
+   "name": "Josh Giddey",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 29.63,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 29.63
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 11.38,
+    "reb": 6.51,
+    "ast": 11.15,
+    "tpm": 1.25,
+    "stl": 0.55,
+    "blk": 0.72,
+    "fga": 10.7,
+    "tpa": 4.23,
+    "fta": 1.42
+   },
+   "inputs": {
+    "vt": {
+     "pts": 12.01,
+     "reb": 5.78,
+     "ast": 11.17,
+     "tpm": 1.77,
+     "stl": 1,
+     "blk": 1,
+     "fga": 11.97,
+     "tpa": 5.98,
+     "fta": 0.8
+    },
+    "l5": {
+     "pts": 11.08,
+     "reb": 7.03,
+     "ast": 10.41,
+     "tpm": 1.05,
+     "stl": 0.37,
+     "blk": 0.66,
+     "fga": 10.13,
+     "tpa": 3.56,
+     "fta": 1.7
+    },
+    "op": {
+     "pts": 11.16,
+     "reb": 6.54,
+     "ast": 12.1,
+     "tpm": 0.99,
+     "stl": 0.36,
+     "blk": 0.53,
+     "fga": 10.19,
+     "tpa": 3.37,
+     "fta": 1.68
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4432822",
+   "name": "Isaac Okoro",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 29.37,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 29.37
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 8.59,
+    "reb": 3.35,
+    "ast": 1.83,
+    "tpm": 1.29,
+    "stl": 1.06,
+    "blk": 0.44,
+    "fga": 6.64,
+    "tpa": 3.77,
+    "fta": 2.12
+   },
+   "inputs": {
+    "vt": {
+     "pts": 8.76,
+     "reb": 3.66,
+     "ast": 1.83,
+     "tpm": 1.18,
+     "stl": 1.83,
+     "blk": 0.2,
+     "fga": 7.11,
+     "tpa": 3.46,
+     "fta": 1.63
+    },
+    "l5": {
+     "pts": 8.71,
+     "reb": 3.31,
+     "ast": 1.85,
+     "tpm": 1.35,
+     "stl": 0.78,
+     "blk": 0.57,
+     "fga": 6.56,
+     "tpa": 3.95,
+     "fta": 2.41
+    },
+    "op": {
+     "pts": 8.26,
+     "reb": 3.09,
+     "ast": 1.79,
+     "tpm": 1.31,
+     "stl": 0.66,
+     "blk": 0.5,
+     "fga": 6.26,
+     "tpa": 3.82,
+     "fta": 2.24
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4397189",
+   "name": "Jalen Smith",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "PF",
+   "status": null,
+   "min": {
+    "recent": 27.32,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 27.32
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 13.64,
+    "reb": 7.63,
+    "ast": 2.75,
+    "tpm": 2.54,
+    "stl": 0.65,
+    "blk": 0.79,
+    "fga": 9.6,
+    "tpa": 5.69,
+    "fta": 1.54
+   },
+   "inputs": {
+    "vt": {
+     "pts": 11.29,
+     "reb": 10.24,
+     "ast": 3.15,
+     "tpm": 1.99,
+     "stl": 0.52,
+     "blk": 0.79,
+     "fga": 7.61,
+     "tpa": 4.46,
+     "fta": 1.84
+    },
+    "l5": {
+     "pts": 14.78,
+     "reb": 6.65,
+     "ast": 2.65,
+     "tpm": 2.67,
+     "stl": 0.69,
+     "blk": 0.86,
+     "fga": 10.57,
+     "tpa": 5.98,
+     "fta": 1.44
+    },
+    "op": {
+     "pts": 14.46,
+     "reb": 6.33,
+     "ast": 2.49,
+     "tpm": 2.91,
+     "stl": 0.72,
+     "blk": 0.7,
+     "fga": 10.3,
+     "tpa": 6.53,
+     "fta": 1.38
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910087",
+   "pid": "2990984",
+   "name": "Buddy Hield",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 25.69,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 25.69
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 14.54,
+    "reb": 4.28,
+    "ast": 2.43,
+    "tpm": 3.7,
+    "stl": 0.92,
+    "blk": 0.15,
+    "fga": 11.34,
+    "tpa": 8.55,
+    "fta": 0.32
+   },
+   "inputs": {
+    "vt": {
+     "pts": 16.51,
+     "reb": 4.98,
+     "ast": 1.11,
+     "tpm": 4.31,
+     "stl": 1.11,
+     "blk": 0,
+     "fga": 12.71,
+     "tpa": 9.95,
+     "fta": 0.55
+    },
+    "l5": {
+     "pts": 13.49,
+     "reb": 3.96,
+     "ast": 2.95,
+     "tpm": 3.33,
+     "stl": 0.91,
+     "blk": 0.2,
+     "fga": 10.6,
+     "tpa": 7.7,
+     "fta": 0.22
+    },
+    "op": {
+     "pts": 13.99,
+     "reb": 4,
+     "ast": 3.08,
+     "tpm": 3.58,
+     "stl": 0.74,
+     "blk": 0.24,
+     "fga": 10.96,
+     "tpa": 8.29,
+     "fta": 0.22
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4278067",
+   "name": "Nic Claxton",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 22.15,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 22.15
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 8.5,
+    "reb": 4.25,
+    "ast": 1.05,
+    "tpm": 0,
+    "stl": 0.99,
+    "blk": 0.88,
+    "fga": 6.11,
+    "tpa": 0,
+    "fta": 1.88
+   },
+   "inputs": {
+    "vt": {
+     "pts": 9.03,
+     "reb": 4.38,
+     "ast": 0.55,
+     "tpm": 0,
+     "stl": 1.64,
+     "blk": 0,
+     "fga": 7.12,
+     "tpa": 0,
+     "fta": 1.1
+    },
+    "l5": {
+     "pts": 7.95,
+     "reb": 4.17,
+     "ast": 1.28,
+     "tpm": 0,
+     "stl": 0.67,
+     "blk": 1.34,
+     "fga": 5.43,
+     "tpa": 0,
+     "fta": 2.16
+    },
+    "op": {
+     "pts": 8.7,
+     "reb": 4.23,
+     "ast": 1.24,
+     "tpm": 0,
+     "stl": 0.78,
+     "blk": 1.16,
+     "fga": 6.01,
+     "tpa": 0,
+     "fta": 2.28
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4395626",
+   "name": "Tre Jones",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 22.09,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 22.09
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 13.28,
+    "reb": 2.3,
+    "ast": 6.28,
+    "tpm": 0.51,
+    "stl": 1.37,
+    "blk": 0.18,
+    "fga": 8.93,
+    "tpa": 1.88,
+    "fta": 4.62
+   },
+   "inputs": {
+    "vt": {
+     "pts": 12.32,
+     "reb": 2.05,
+     "ast": 5.98,
+     "tpm": 0.7,
+     "stl": 2.39,
+     "blk": 0,
+     "fga": 8.37,
+     "tpa": 2.56,
+     "fta": 4.44
+    },
+    "l5": {
+     "pts": 13.67,
+     "reb": 2.48,
+     "ast": 5.99,
+     "tpm": 0.44,
+     "stl": 0.95,
+     "blk": 0.29,
+     "fga": 9.14,
+     "tpa": 1.62,
+     "fta": 4.72
+    },
+    "op": {
+     "pts": 13.7,
+     "reb": 2.31,
+     "ast": 6.96,
+     "tpm": 0.42,
+     "stl": 0.9,
+     "blk": 0.23,
+     "fga": 9.2,
+     "tpa": 1.54,
+     "fta": 4.66
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4431687",
+   "name": "Patrick Williams",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 18.85,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 18.85
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 6.09,
+    "reb": 2.68,
+    "ast": 0.97,
+    "tpm": 1.07,
+    "stl": 0.69,
+    "blk": 0.23,
+    "fga": 5.33,
+    "tpa": 2.83,
+    "fta": 0.45
+   },
+   "inputs": {
+    "vt": {
+     "pts": 4.74,
+     "reb": 1.65,
+     "ast": 1.1,
+     "tpm": 0.94,
+     "stl": 0.55,
+     "blk": 0,
+     "fga": 4.39,
+     "tpa": 2.47,
+     "fta": 0
+    },
+    "l5": {
+     "pts": 6.81,
+     "reb": 3.21,
+     "ast": 0.93,
+     "tpm": 1.15,
+     "stl": 0.8,
+     "blk": 0.34,
+     "fga": 5.85,
+     "tpa": 3.03,
+     "fta": 0.66
+    },
+    "op": {
+     "pts": 6.49,
+     "reb": 3,
+     "ast": 0.9,
+     "tpm": 1.11,
+     "stl": 0.68,
+     "blk": 0.3,
+     "fga": 5.57,
+     "tpa": 2.93,
+     "fta": 0.61
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4683750",
+   "name": "Jordan Hawkins",
+   "team": "CHI",
+   "opp": "CLE",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 17.4,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 17.4
+   },
+   "pace": 0.99,
+   "paceSource": "market",
+   "proj": {
+    "pts": 9.99,
+    "reb": 1.6,
+    "ast": 1.65,
+    "tpm": 2.3,
+    "stl": 0.26,
+    "blk": 0.21,
+    "fga": 8.7,
+    "tpa": 6.62,
+    "fta": 0.9
+   },
+   "inputs": {
+    "vt": {
+     "pts": 12.28,
+     "reb": 0.78,
+     "ast": 2.35,
+     "tpm": 2.98,
+     "stl": 0,
+     "blk": 0,
+     "fga": 10.96,
+     "tpa": 8.61,
+     "fta": 0.78
+    },
+    "l5": {
+     "pts": 8.91,
+     "reb": 1.94,
+     "ast": 1.32,
+     "tpm": 1.94,
+     "stl": 0.4,
+     "blk": 0.27,
+     "fga": 7.61,
+     "tpa": 5.59,
+     "fta": 0.95
+    },
+    "op": {
+     "pts": 9.15,
+     "reb": 1.96,
+     "ast": 1.38,
+     "tpm": 2.08,
+     "stl": 0.32,
+     "blk": 0.32,
+     "fga": 7.87,
+     "tpa": 6.02,
+     "fta": 0.93
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "3992",
+   "name": "James Harden",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "PG",
+   "status": "Day-To-Day",
+   "min": {
+    "recent": 35.39,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 35.39
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 22.82,
+    "reb": 4.74,
+    "ast": 7.04,
+    "tpm": 3.08,
+    "stl": 0.75,
+    "blk": 0.41,
+    "fga": 15.1,
+    "tpa": 8.1,
+    "fta": 7.5
+   },
+   "inputs": {
+    "vt": {
+     "pts": 22.9,
+     "reb": 5.62,
+     "ast": 7.94,
+     "tpm": 3.4,
+     "stl": 0.99,
+     "blk": 0.33,
+     "fga": 15.55,
+     "tpa": 8.93,
+     "fta": 6.95
+    },
+    "l5": {
+     "pts": 22.8,
+     "reb": 4.51,
+     "ast": 6.7,
+     "tpm": 2.9,
+     "stl": 0.6,
+     "blk": 0.47,
+     "fga": 14.97,
+     "tpa": 7.63,
+     "fta": 7.71
+    },
+    "op": {
+     "pts": 22.77,
+     "reb": 4.15,
+     "ast": 6.58,
+     "tpm": 3,
+     "stl": 0.7,
+     "blk": 0.42,
+     "fga": 14.83,
+     "tpa": 7.87,
+     "fta": 7.76
+    }
+   },
+   "n": {
+    "vt": 3,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "3908809",
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 33.81,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 33.81
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 27.69,
+    "reb": 3.78,
+    "ast": 4.99,
+    "tpm": 2.2,
+    "stl": 1.77,
+    "blk": 0.53,
+    "fga": 20.47,
+    "tpa": 7.1,
+    "fta": 7.07
+   },
+   "inputs": {
+    "vt": {
+     "pts": 29.61,
+     "reb": 4.24,
+     "ast": 5.05,
+     "tpm": 2.37,
+     "stl": 1.21,
+     "blk": 0.4,
+     "fga": 21.41,
+     "tpa": 7.68,
+     "fta": 8.28
+    },
+    "l5": {
+     "pts": 26.96,
+     "reb": 3.7,
+     "ast": 5,
+     "tpm": 2.09,
+     "stl": 1.87,
+     "blk": 0.61,
+     "fga": 20.15,
+     "tpa": 6.76,
+     "fta": 6.53
+    },
+    "op": {
+     "pts": 26.74,
+     "reb": 3.41,
+     "ast": 4.91,
+     "tpm": 2.16,
+     "stl": 2.18,
+     "blk": 0.54,
+     "fga": 19.97,
+     "tpa": 6.97,
+     "fta": 6.57
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4066328",
+   "name": "Jarrett Allen",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 30.27,
+    "restCut": 0,
+    "vacated": 2.8,
+    "blowout": 0,
+    "final": 33.07
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 13.98,
+    "reb": 9.5,
+    "ast": 2.45,
+    "tpm": 0.05,
+    "stl": 1.1,
+    "blk": 1.25,
+    "fga": 9.15,
+    "tpa": 0.12,
+    "fta": 3.72
+   },
+   "inputs": {
+    "vt": {
+     "pts": 14.73,
+     "reb": 9.17,
+     "ast": 3.06,
+     "tpm": 0,
+     "stl": 1.18,
+     "blk": 1.65,
+     "fga": 9.87,
+     "tpa": 0,
+     "fta": 3.53
+    },
+    "l5": {
+     "pts": 13.48,
+     "reb": 9.67,
+     "ast": 2.24,
+     "tpm": 0.07,
+     "stl": 1.13,
+     "blk": 1.15,
+     "fga": 8.66,
+     "tpa": 0.19,
+     "fta": 3.87
+    },
+    "op": {
+     "pts": 13.89,
+     "reb": 9.61,
+     "ast": 2.11,
+     "tpm": 0.06,
+     "stl": 0.97,
+     "blk": 1,
+     "fga": 9.1,
+     "tpa": 0.16,
+     "fta": 3.69
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4576087",
+   "name": "Peyton Watson",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 27.69,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 27.69
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 11.16,
+    "reb": 5.75,
+    "ast": 2.22,
+    "tpm": 1.27,
+    "stl": 0.46,
+    "blk": 2.59,
+    "fga": 9.11,
+    "tpa": 3.59,
+    "fta": 2.65
+   },
+   "inputs": {
+    "vt": {
+     "pts": 11.77,
+     "reb": 7.67,
+     "ast": 1.64,
+     "tpm": 1.16,
+     "stl": 0,
+     "blk": 3.84,
+     "fga": 9.32,
+     "tpa": 3.29,
+     "fta": 3.29
+    },
+    "l5": {
+     "pts": 11.17,
+     "reb": 4.56,
+     "ast": 2.39,
+     "tpm": 1.42,
+     "stl": 0.68,
+     "blk": 1.8,
+     "fga": 9.27,
+     "tpa": 4.02,
+     "fta": 2.39
+    },
+    "op": {
+     "pts": 10.53,
+     "reb": 5.41,
+     "ast": 2.59,
+     "tpm": 1.17,
+     "stl": 0.64,
+     "blk": 2.4,
+     "fga": 8.68,
+     "tpa": 3.3,
+     "fta": 2.37
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4683747",
+   "name": "Jaylon Tyson",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 25.19,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 25.19
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 9.16,
+    "reb": 4.64,
+    "ast": 2.43,
+    "tpm": 1.34,
+    "stl": 0.79,
+    "blk": 0.34,
+    "fga": 8.12,
+    "tpa": 4.19,
+    "fta": 1.14
+   },
+   "inputs": {
+    "vt": {
+     "pts": 11.42,
+     "reb": 5.54,
+     "ast": 2.05,
+     "tpm": 1.18,
+     "stl": 1.03,
+     "blk": 0.82,
+     "fga": 9.64,
+     "tpa": 3.69,
+     "fta": 1.85
+    },
+    "l5": {
+     "pts": 8.37,
+     "reb": 3.95,
+     "ast": 2.5,
+     "tpm": 1.52,
+     "stl": 0.7,
+     "blk": 0.12,
+     "fga": 7.68,
+     "tpa": 4.77,
+     "fta": 0.83
+    },
+    "op": {
+     "pts": 7.95,
+     "reb": 4.67,
+     "ast": 2.71,
+     "tpm": 1.25,
+     "stl": 0.67,
+     "blk": 0.16,
+     "fga": 7.2,
+     "tpa": 3.91,
+     "fta": 0.83
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "4066757",
+   "name": "Sam Merrill",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 23.95,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 23.95
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 8.13,
+    "reb": 2.69,
+    "ast": 2.23,
+    "tpm": 1.84,
+    "stl": 0.87,
+    "blk": 0.54,
+    "fga": 6.8,
+    "tpa": 5.15,
+    "fta": 1.08
+   },
+   "inputs": {
+    "vt": {
+     "pts": 8.54,
+     "reb": 2,
+     "ast": 3.2,
+     "tpm": 2,
+     "stl": 1.2,
+     "blk": 1,
+     "fga": 7.39,
+     "tpa": 5.6,
+     "fta": 0.8
+    },
+    "l5": {
+     "pts": 8.15,
+     "reb": 2.77,
+     "ast": 1.75,
+     "tpm": 1.92,
+     "stl": 0.74,
+     "blk": 0.3,
+     "fga": 6.72,
+     "tpa": 5.38,
+     "fta": 1.21
+    },
+    "op": {
+     "pts": 7.68,
+     "reb": 3.28,
+     "ast": 1.9,
+     "tpm": 1.57,
+     "stl": 0.7,
+     "blk": 0.4,
+     "fga": 6.3,
+     "tpa": 4.41,
+     "fta": 1.2
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "5041951",
+   "name": "Meleek Thomas",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 22.32,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 22.32
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 11.67,
+    "reb": 3,
+    "ast": 2.33,
+    "tpm": 1.91,
+    "stl": 1.38,
+    "blk": 0.04,
+    "fga": 9.66,
+    "tpa": 4.77,
+    "fta": 0.76
+   },
+   "inputs": {
+    "vt": {
+     "pts": 12.69,
+     "reb": 3.98,
+     "ast": 2.21,
+     "tpm": 2.12,
+     "stl": 1.33,
+     "blk": 0,
+     "fga": 10.16,
+     "tpa": 5.3,
+     "fta": 1.33
+    },
+    "l5": {
+     "pts": 11.56,
+     "reb": 2.39,
+     "ast": 2.3,
+     "tpm": 1.96,
+     "stl": 1.43,
+     "blk": 0.05,
+     "fga": 9.71,
+     "tpa": 4.92,
+     "fta": 0.51
+    },
+    "op": {
+     "pts": 10.79,
+     "reb": 2.83,
+     "ast": 2.49,
+     "tpm": 1.61,
+     "stl": 1.36,
+     "blk": 0.07,
+     "fga": 9.1,
+     "tpa": 4.03,
+     "fta": 0.51
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "5023693",
+   "name": "Tyrese Proctor",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 20.8,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 20.8
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 9.05,
+    "reb": 2.41,
+    "ast": 2.15,
+    "tpm": 1.2,
+    "stl": 0.42,
+    "blk": 0.26,
+    "fga": 7.31,
+    "tpa": 3.17,
+    "fta": 1.29
+   },
+   "inputs": {
+    "vt": {
+     "pts": 10.36,
+     "reb": 2.1,
+     "ast": 1.68,
+     "tpm": 1.27,
+     "stl": 0.84,
+     "blk": 0.42,
+     "fga": 7.98,
+     "tpa": 3.36,
+     "fta": 2.1
+    },
+    "l5": {
+     "pts": 8.71,
+     "reb": 2.36,
+     "ast": 2.27,
+     "tpm": 1.26,
+     "stl": 0.25,
+     "blk": 0.17,
+     "fga": 7.22,
+     "tpa": 3.35,
+     "fta": 0.94
+    },
+    "op": {
+     "pts": 8.18,
+     "reb": 2.79,
+     "ast": 2.47,
+     "tpm": 1.04,
+     "stl": 0.23,
+     "blk": 0.22,
+     "fga": 6.76,
+     "tpa": 2.75,
+     "fta": 0.93
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910087",
+   "pid": "2995706",
+   "name": "Mario Hezonja",
+   "team": "CLE",
+   "opp": "CHI",
+   "pos": "PF",
+   "status": null,
+   "min": {
+    "recent": 15.27,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 15.27
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 7.23,
+    "reb": 4.82,
+    "ast": 1.46,
+    "tpm": 0.86,
+    "stl": 0.34,
+    "blk": 0.05,
+    "fga": 6.23,
+    "tpa": 2.33,
+    "fta": 0.15
+   },
+   "inputs": {
+    "vt": {
+     "pts": 8.51,
+     "reb": 5.14,
+     "ast": 1.14,
+     "tpm": 0.84,
+     "stl": 0.57,
+     "blk": 0,
+     "fga": 7.42,
+     "tpa": 2.28,
+     "fta": 0
+    },
+    "l5": {
+     "pts": 6.44,
+     "reb": 4.77,
+     "ast": 1.47,
+     "tpm": 0.9,
+     "stl": 0.23,
+     "blk": 0.07,
+     "fga": 5.52,
+     "tpa": 2.44,
+     "fta": 0.2
+    },
+    "op": {
+     "pts": 7,
+     "reb": 4.57,
+     "ast": 1.76,
+     "tpm": 0.82,
+     "stl": 0.26,
+     "blk": 0.06,
+     "fga": 5.97,
+     "tpa": 2.22,
+     "fta": 0.24
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 5,
+    "oppGp": 20
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910089",
+   "pid": "4431736",
+   "name": "Toumani Camara",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 32.18,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 31.43
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 11.86,
+    "reb": 4.56,
+    "ast": 1.82,
+    "tpm": 2.32,
+    "stl": 1.23,
+    "blk": 0.44,
+    "fga": 10.25,
+    "tpa": 7.04,
+    "fta": 1.65
+   },
+   "inputs": {
+    "vt": {
+     "pts": 13.27,
+     "reb": 5.09,
+     "ast": 2.97,
+     "tpm": 2.72,
+     "stl": 1.91,
+     "blk": 0.21,
+     "fga": 11.45,
+     "tpa": 8.27,
+     "fta": 1.91
+    },
+    "l5": {
+     "pts": 11.63,
+     "reb": 4.59,
+     "ast": 1.46,
+     "tpm": 2.25,
+     "stl": 0.88,
+     "blk": 0.58,
+     "fga": 10.16,
+     "tpa": 6.83,
+     "fta": 1.46
+    },
+    "op": {
+     "pts": 10.77,
+     "reb": 3.98,
+     "ast": 1.17,
+     "tpm": 2,
+     "stl": 1.04,
+     "blk": 0.49,
+     "fga": 9.16,
+     "tpa": 6.09,
+     "fta": 1.64
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4683021",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "PF",
+   "status": null,
+   "min": {
+    "recent": 31.43,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 30.68
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 22.71,
+    "reb": 7.84,
+    "ast": 5.41,
+    "tpm": 2.04,
+    "stl": 1.04,
+    "blk": 0.47,
+    "fga": 14.52,
+    "tpa": 5.27,
+    "fta": 7.94
+   },
+   "inputs": {
+    "vt": {
+     "pts": 21.58,
+     "reb": 8.05,
+     "ast": 5.56,
+     "tpm": 1.93,
+     "stl": 0.77,
+     "blk": 0.38,
+     "fga": 12.84,
+     "tpa": 4.98,
+     "fta": 9
+    },
+    "l5": {
+     "pts": 23.81,
+     "reb": 7.63,
+     "ast": 5.51,
+     "tpm": 2.21,
+     "stl": 1.12,
+     "blk": 0.54,
+     "fga": 15.71,
+     "tpa": 5.71,
+     "fta": 7.58
+    },
+    "op": {
+     "pts": 22.39,
+     "reb": 7.91,
+     "ast": 5.11,
+     "tpm": 1.93,
+     "stl": 1.22,
+     "blk": 0.46,
+     "fga": 14.63,
+     "tpa": 4.98,
+     "fta": 7.35
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910089",
+   "pid": "3995",
+   "name": "Jrue Holiday",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 30.52,
+    "restCut": 0,
+    "vacated": 3.55,
+    "blowout": 0.75,
+    "final": 33.32
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 17.62,
+    "reb": 4.96,
+    "ast": 5.95,
+    "tpm": 2.72,
+    "stl": 1.56,
+    "blk": 0.32,
+    "fga": 14.12,
+    "tpa": 7.35,
+    "fta": 3.23
+   },
+   "inputs": {
+    "vt": {
+     "pts": 19.79,
+     "reb": 6.32,
+     "ast": 7.14,
+     "tpm": 2.94,
+     "stl": 1.1,
+     "blk": 0.27,
+     "fga": 14.55,
+     "tpa": 7.96,
+     "fta": 5.22
+    },
+    "l5": {
+     "pts": 16.17,
+     "reb": 4.35,
+     "ast": 5.66,
+     "tpm": 2.58,
+     "stl": 1.59,
+     "blk": 0.35,
+     "fga": 13.56,
+     "tpa": 6.99,
+     "fta": 2.21
+    },
+    "op": {
+     "pts": 17.38,
+     "reb": 4.43,
+     "ast": 5.13,
+     "tpm": 2.67,
+     "stl": 1.99,
+     "blk": 0.32,
+     "fga": 14.44,
+     "tpa": 7.23,
+     "fta": 2.58
+    }
+   },
+   "n": {
+    "vt": 4,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910089",
+   "pid": "5105565",
+   "name": "Donovan Clingan",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 29.32,
+    "restCut": 0,
+    "vacated": 3.55,
+    "blowout": 0.75,
+    "final": 32.12
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 13.51,
+    "reb": 14.21,
+    "ast": 3.13,
+    "tpm": 0.95,
+    "stl": 0.73,
+    "blk": 3.01,
+    "fga": 9.65,
+    "tpa": 2.76,
+    "fta": 3.61
+   },
+   "inputs": {
+    "vt": {
+     "pts": 13.89,
+     "reb": 15.01,
+     "ast": 3.41,
+     "tpm": 0.86,
+     "stl": 0.91,
+     "blk": 3.64,
+     "fga": 9.55,
+     "tpa": 2.5,
+     "fta": 4.32
+    },
+    "l5": {
+     "pts": 13.09,
+     "reb": 13.6,
+     "ast": 2.88,
+     "tpm": 0.96,
+     "stl": 0.67,
+     "blk": 2.79,
+     "fga": 9.57,
+     "tpa": 2.8,
+     "fta": 3.11
+    },
+    "op": {
+     "pts": 13.7,
+     "reb": 14.21,
+     "ast": 3.19,
+     "tpm": 1.02,
+     "stl": 0.62,
+     "blk": 2.68,
+     "fga": 9.86,
+     "tpa": 2.96,
+     "fta": 3.55
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910089",
+   "pid": "5081727",
+   "name": "Sidy Cissoko",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 28.16,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 27.41
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 6.84,
+    "reb": 4.03,
+    "ast": 1.41,
+    "tpm": 1.09,
+    "stl": 1.09,
+    "blk": 0.48,
+    "fga": 4.8,
+    "tpa": 3.23,
+    "fta": 2.3
+   },
+   "inputs": {
+    "vt": {
+     "pts": 2.24,
+     "reb": 4.35,
+     "ast": 1.45,
+     "tpm": 0,
+     "stl": 1.45,
+     "blk": 0,
+     "fga": 0,
+     "tpa": 0,
+     "fta": 2.9
+    },
+    "l5": {
+     "pts": 8.69,
+     "reb": 3.91,
+     "ast": 1.38,
+     "tpm": 1.58,
+     "stl": 0.9,
+     "blk": 0.66,
+     "fga": 6.89,
+     "tpa": 4.68,
+     "fta": 1.85
+    },
+    "op": {
+     "pts": 8.98,
+     "reb": 3.86,
+     "ast": 1.4,
+     "tpm": 1.53,
+     "stl": 0.99,
+     "blk": 0.7,
+     "fga": 6.83,
+     "tpa": 4.52,
+     "fta": 2.29
+    }
+   },
+   "n": {
+    "vt": 1,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4279888",
+   "name": "Ja Morant",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 27.22,
+    "restCut": 0,
+    "vacated": 3.55,
+    "blowout": 0,
+    "final": 30.77
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 19.52,
+    "reb": 3.13,
+    "ast": 6.28,
+    "tpm": 1.71,
+    "stl": 0.91,
+    "blk": 0.39,
+    "fga": 15.81,
+    "tpa": 4.7,
+    "fta": 2.8
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 18.9,
+     "reb": 3.11,
+     "ast": 6.54,
+     "tpm": 1.68,
+     "stl": 0.82,
+     "blk": 0.4,
+     "fga": 15.38,
+     "tpa": 4.64,
+     "fta": 2.61
+    },
+    "op": {
+     "pts": 20.35,
+     "reb": 3.17,
+     "ast": 5.93,
+     "tpm": 1.74,
+     "stl": 1.03,
+     "blk": 0.37,
+     "fga": 16.37,
+     "tpa": 4.79,
+     "fta": 3.05
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910089",
+   "pid": "4683678",
+   "name": "Scoot Henderson",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 27.08,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 27.08
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 13.89,
+    "reb": 3.23,
+    "ast": 3.2,
+    "tpm": 1.56,
+    "stl": 0.85,
+    "blk": 0.53,
+    "fga": 11.49,
+    "tpa": 5.58,
+    "fta": 3.92
+   },
+   "inputs": {
+    "vt": {
+     "pts": 13.53,
+     "reb": 2.7,
+     "ast": 4.63,
+     "tpm": 1.57,
+     "stl": 1.35,
+     "blk": 0.39,
+     "fga": 11.2,
+     "tpa": 5.6,
+     "fta": 3.86
+    },
+    "l5": {
+     "pts": 13.79,
+     "reb": 3.47,
+     "ast": 2.58,
+     "tpm": 1.58,
+     "stl": 0.61,
+     "blk": 0.58,
+     "fga": 11.66,
+     "tpa": 5.65,
+     "fta": 3.58
+    },
+    "op": {
+     "pts": 14.38,
+     "reb": 3.43,
+     "ast": 2.61,
+     "tpm": 1.53,
+     "stl": 0.68,
+     "blk": 0.61,
+     "fga": 11.56,
+     "tpa": 5.46,
+     "fta": 4.43
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4066211",
+   "name": "Robert Williams III",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "min": {
+    "recent": 16.89,
+    "restCut": 0,
+    "vacated": 3.55,
+    "blowout": 0,
+    "final": 20.44
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 5.93,
+    "reb": 6.25,
+    "ast": 1.61,
+    "tpm": 0,
+    "stl": 0.94,
+    "blk": 1.1,
+    "fga": 3.7,
+    "tpa": 0,
+    "fta": 1.62
+   },
+   "inputs": {
+    "vt": {
+     "pts": 4.25,
+     "reb": 3.95,
+     "ast": 2.37,
+     "tpm": 0,
+     "stl": 1.58,
+     "blk": 0.79,
+     "fga": 2.37,
+     "tpa": 0,
+     "fta": 1.58
+    },
+    "l5": {
+     "pts": 6.51,
+     "reb": 7.1,
+     "ast": 1.22,
+     "tpm": 0,
+     "stl": 0.69,
+     "blk": 1.25,
+     "fga": 4.21,
+     "tpa": 0,
+     "fta": 1.54
+    },
+    "op": {
+     "pts": 6.85,
+     "reb": 7.42,
+     "ast": 1.36,
+     "tpm": 0,
+     "stl": 0.65,
+     "blk": 1.2,
+     "fga": 4.34,
+     "tpa": 0,
+     "fta": 1.76
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": true
+  },
+  {
+   "gid": "401910089",
+   "pid": "4703889",
+   "name": "Jayson Kent",
+   "team": "POR",
+   "opp": "UTAH",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 11.65,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 11.65
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 4.08,
+    "reb": 1.58,
+    "ast": 0.47,
+    "tpm": 0.91,
+    "stl": 0.47,
+    "blk": 0,
+    "fga": 3.67,
+    "tpa": 2.61,
+    "fta": 0.37
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 4.07,
+     "reb": 1.59,
+     "ast": 0.47,
+     "tpm": 0.92,
+     "stl": 0.45,
+     "blk": 0,
+     "fga": 3.68,
+     "tpa": 2.64,
+     "fta": 0.33
+    },
+    "op": {
+     "pts": 4.09,
+     "reb": 1.57,
+     "ast": 0.47,
+     "tpm": 0.89,
+     "stl": 0.5,
+     "blk": 0,
+     "fga": 3.65,
+     "tpa": 2.56,
+     "fta": 0.41
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 5,
+    "oppGp": 22
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4433627",
+   "name": "Keyonte George",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 35.12,
+    "restCut": 0,
+    "vacated": 2.88,
+    "blowout": 0.75,
+    "final": 37.25
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 23.62,
+    "reb": 4.29,
+    "ast": 6,
+    "tpm": 3.21,
+    "stl": 1.48,
+    "blk": 0.17,
+    "fga": 16.52,
+    "tpa": 8.18,
+    "fta": 6.41
+   },
+   "inputs": {
+    "vt": {
+     "pts": 24.84,
+     "reb": 4.66,
+     "ast": 6.3,
+     "tpm": 3.11,
+     "stl": 1.4,
+     "blk": 0,
+     "fga": 17.26,
+     "tpa": 7.93,
+     "fta": 7
+    },
+    "l5": {
+     "pts": 22.22,
+     "reb": 4.06,
+     "ast": 6.34,
+     "tpm": 3.16,
+     "stl": 1.46,
+     "blk": 0.27,
+     "fga": 15.85,
+     "tpa": 8.04,
+     "fta": 5.58
+    },
+    "op": {
+     "pts": 24.27,
+     "reb": 4.24,
+     "ast": 5.26,
+     "tpm": 3.38,
+     "stl": 1.6,
+     "blk": 0.21,
+     "fga": 16.67,
+     "tpa": 8.62,
+     "fta": 6.94
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "5041955",
+   "name": "Darryn Peterson",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "PG",
+   "status": null,
+   "min": {
+    "recent": 31.63,
+    "restCut": 0,
+    "vacated": 5.26,
+    "blowout": 0.75,
+    "final": 36.14
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 18.79,
+    "reb": 5.07,
+    "ast": 4.13,
+    "tpm": 2.05,
+    "stl": 1.22,
+    "blk": 0.77,
+    "fga": 15.44,
+    "tpa": 6.86,
+    "fta": 5.02
+   },
+   "inputs": {
+    "vt": {
+     "pts": 16.19,
+     "reb": 4.07,
+     "ast": 4.07,
+     "tpm": 2.43,
+     "stl": 1.02,
+     "blk": 1.02,
+     "fga": 15.27,
+     "tpa": 8.14,
+     "fta": 2.04
+    },
+    "l5": {
+     "pts": 19.14,
+     "reb": 5.39,
+     "ast": 4.47,
+     "tpm": 1.83,
+     "stl": 1.26,
+     "blk": 0.73,
+     "fga": 15.18,
+     "tpa": 6.13,
+     "fta": 5.71
+    },
+    "op": {
+     "pts": 20.93,
+     "reb": 5.63,
+     "ast": 3.72,
+     "tpm": 1.96,
+     "stl": 1.38,
+     "blk": 0.58,
+     "fga": 15.96,
+     "tpa": 6.56,
+     "fta": 7.1
+    }
+   },
+   "n": {
+    "vt": 1,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4873138",
+   "name": "Ace Bailey",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 30.79,
+    "restCut": 0,
+    "vacated": 7.21,
+    "blowout": 0.75,
+    "final": 37.25
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 16.86,
+    "reb": 6.62,
+    "ast": 2.37,
+    "tpm": 2.12,
+    "stl": 1.51,
+    "blk": 1.18,
+    "fga": 14.39,
+    "tpa": 6.64,
+    "fta": 2
+   },
+   "inputs": {
+    "vt": {
+     "pts": 14.73,
+     "reb": 7.64,
+     "ast": 2.81,
+     "tpm": 1.93,
+     "stl": 1.21,
+     "blk": 2.01,
+     "fga": 13.26,
+     "tpa": 6.03,
+     "fta": 0.8
+    },
+    "l5": {
+     "pts": 17.88,
+     "reb": 6.66,
+     "ast": 2.22,
+     "tpm": 2.28,
+     "stl": 1.68,
+     "blk": 0.8,
+     "fga": 15.16,
+     "tpa": 7.14,
+     "fta": 2.31
+    },
+    "op": {
+     "pts": 17.62,
+     "reb": 5.54,
+     "ast": 2.14,
+     "tpm": 2.1,
+     "stl": 1.58,
+     "blk": 0.85,
+     "fga": 14.5,
+     "tpa": 6.57,
+     "fta": 2.8
+    }
+   },
+   "n": {
+    "vt": 4,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "5105839",
+   "name": "Brice Sensabaugh",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "SF",
+   "status": null,
+   "min": {
+    "recent": 22.64,
+    "restCut": 0,
+    "vacated": 5.26,
+    "blowout": 0.75,
+    "final": 27.15
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 15.71,
+    "reb": 4.55,
+    "ast": 2.52,
+    "tpm": 2.56,
+    "stl": 0.69,
+    "blk": 0.34,
+    "fga": 12.27,
+    "tpa": 6.28,
+    "fta": 1.64
+   },
+   "inputs": {
+    "vt": {
+     "pts": 18.6,
+     "reb": 4.55,
+     "ast": 1.82,
+     "tpm": 2.78,
+     "stl": 0.68,
+     "blk": 0.46,
+     "fga": 13.42,
+     "tpa": 6.83,
+     "fta": 3.64
+    },
+    "l5": {
+     "pts": 15.09,
+     "reb": 4.58,
+     "ast": 3.06,
+     "tpm": 2.59,
+     "stl": 0.69,
+     "blk": 0.32,
+     "fga": 12.27,
+     "tpa": 6.36,
+     "fta": 0.82
+    },
+    "op": {
+     "pts": 13.64,
+     "reb": 4.5,
+     "ast": 2.49,
+     "tpm": 2.29,
+     "stl": 0.71,
+     "blk": 0.25,
+     "fga": 11.11,
+     "tpa": 5.63,
+     "fta": 0.72
+    }
+   },
+   "n": {
+    "vt": 5,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4397077",
+   "name": "Jaxson Hayes",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 22.42,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0.75,
+    "final": 21.67
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 9.9,
+    "reb": 7.05,
+    "ast": 1.63,
+    "tpm": 0,
+    "stl": 1.02,
+    "blk": 0.72,
+    "fga": 6.05,
+    "tpa": 0.01,
+    "fta": 3.53
+   },
+   "inputs": {
+    "vt": {
+     "pts": 12.53,
+     "reb": 7.69,
+     "ast": 2.2,
+     "tpm": 0,
+     "stl": 2.2,
+     "blk": 1.1,
+     "fga": 7.69,
+     "tpa": 0,
+     "fta": 4.4
+    },
+    "l5": {
+     "pts": 8.56,
+     "reb": 6.71,
+     "ast": 1.34,
+     "tpm": 0.01,
+     "stl": 0.51,
+     "blk": 0.56,
+     "fga": 5.16,
+     "tpa": 0.02,
+     "fta": 3.16
+    },
+    "op": {
+     "pts": 9.06,
+     "reb": 6.87,
+     "ast": 1.44,
+     "tpm": 0.01,
+     "stl": 0.53,
+     "blk": 0.55,
+     "fga": 5.58,
+     "tpa": 0.02,
+     "fta": 3.15
+    }
+   },
+   "n": {
+    "vt": 1,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4277919",
+   "name": "Mo Bamba",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 20.62,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 20.62
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 7.02,
+    "reb": 7.24,
+    "ast": 0.67,
+    "tpm": 0.29,
+    "stl": 0.76,
+    "blk": 1.08,
+    "fga": 4.71,
+    "tpa": 0.72,
+    "fta": 1.84
+   },
+   "inputs": {
+    "vt": {
+     "pts": 7.19,
+     "reb": 7.6,
+     "ast": 0,
+     "tpm": 0,
+     "stl": 1.9,
+     "blk": 0,
+     "fga": 3.8,
+     "tpa": 0,
+     "fta": 3.8
+    },
+    "l5": {
+     "pts": 6.73,
+     "reb": 7.02,
+     "ast": 0.93,
+     "tpm": 0.42,
+     "stl": 0.27,
+     "blk": 1.55,
+     "fga": 4.93,
+     "tpa": 1.04,
+     "fta": 1
+    },
+    "op": {
+     "pts": 7.23,
+     "reb": 7.18,
+     "ast": 1,
+     "tpm": 0.42,
+     "stl": 0.28,
+     "blk": 1.53,
+     "fga": 5.33,
+     "tpa": 1.02,
+     "fta": 1
+    }
+   },
+   "n": {
+    "vt": 1,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "3102530",
+   "name": "Jusuf Nurkic",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "C",
+   "status": null,
+   "min": {
+    "recent": 19.67,
+    "restCut": 0,
+    "vacated": 0,
+    "blowout": 0,
+    "final": 19.67
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 8.73,
+    "reb": 8.25,
+    "ast": 9.2,
+    "tpm": 0.94,
+    "stl": 0.86,
+    "blk": 0,
+    "fga": 7.46,
+    "tpa": 2.41,
+    "fta": 0.64
+   },
+   "inputs": {
+    "vt": {
+     "pts": 11.91,
+     "reb": 6.79,
+     "ast": 3.82,
+     "tpm": 1,
+     "stl": 1.27,
+     "blk": 0,
+     "fga": 9.34,
+     "tpa": 2.55,
+     "fta": 2.12
+    },
+    "l5": {
+     "pts": 7.12,
+     "reb": 8.79,
+     "ast": 11.15,
+     "tpm": 0.93,
+     "stl": 0.68,
+     "blk": 0,
+     "fga": 6.42,
+     "tpa": 2.37,
+     "fta": 0
+    },
+    "op": {
+     "pts": 7.69,
+     "reb": 8.99,
+     "ast": 11.97,
+     "tpm": 0.91,
+     "stl": 0.7,
+     "blk": 0,
+     "fga": 6.95,
+     "tpa": 2.33,
+     "fta": 0
+    }
+   },
+   "n": {
+    "vt": 2,
+    "own5": 3,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4432174",
+   "name": "Cam Thomas",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 16,
+    "restCut": 0,
+    "vacated": 8,
+    "blowout": 0,
+    "final": 24
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 10.98,
+    "reb": 1.41,
+    "ast": 3,
+    "tpm": 1.55,
+    "stl": 1.48,
+    "blk": 0,
+    "fga": 10.45,
+    "tpa": 4.41,
+    "fta": 0
+   },
+   "inputs": {
+    "vt": null,
+    "l5": {
+     "pts": 11.19,
+     "reb": 1.52,
+     "ast": 3.04,
+     "tpm": 1.6,
+     "stl": 1.52,
+     "blk": 0,
+     "fga": 10.65,
+     "tpa": 4.56,
+     "fta": 0
+    },
+    "op": {
+     "pts": 10.7,
+     "reb": 1.27,
+     "ast": 2.94,
+     "tpm": 1.47,
+     "stl": 1.43,
+     "blk": 0,
+     "fga": 10.19,
+     "tpa": 4.2,
+     "fta": 0
+    }
+   },
+   "n": {
+    "vt": 0,
+    "own5": 1,
+    "oppGp": 21
+   },
+   "defAdj": false
+  },
+  {
+   "gid": "401910089",
+   "pid": "4065663",
+   "name": "Josh Okogie",
+   "team": "UTAH",
+   "opp": "POR",
+   "pos": "SG",
+   "status": null,
+   "min": {
+    "recent": 15.91,
+    "restCut": 0,
+    "vacated": 8,
+    "blowout": 0,
+    "final": 23.91
+   },
+   "pace": 1.01,
+   "paceSource": "market",
+   "proj": {
+    "pts": 5.12,
+    "reb": 2.49,
+    "ast": 0.63,
+    "tpm": 0.88,
+    "stl": 0.95,
+    "blk": 0.21,
+    "fga": 4.21,
+    "tpa": 2.82,
+    "fta": 1.53
+   },
+   "inputs": {
+    "vt": {
+     "pts": 1.62,
+     "reb": 1.73,
+     "ast": 0,
+     "tpm": 0.54,
+     "stl": 0,
+     "blk": 0,
+     "fga": 1.73,
+     "tpa": 1.73,
+     "fta": 0
+    },
+    "l5": {
+     "pts": 6.59,
+     "reb": 3.04,
+     "ast": 0.91,
+     "tpm": 1.06,
+     "stl": 1.4,
+     "blk": 0.29,
+     "fga": 5.37,
+     "tpa": 3.4,
+     "fta": 2
+    },
+    "op": {
+     "pts": 6.67,
+     "reb": 2.53,
+     "ast": 0.88,
+     "tpm": 0.98,
+     "stl": 1.31,
+     "blk": 0.31,
+     "fga": 5.14,
+     "tpa": 3.13,
+     "fta": 2.42
+    }
+   },
+   "n": {
+    "vt": 1,
+    "own5": 5,
+    "oppGp": 21
+   },
+   "defAdj": false
+  }
+ ]
+}

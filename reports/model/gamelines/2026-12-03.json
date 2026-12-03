@@ -1,0 +1,32 @@
+{
+ "401910086": {
+  "label": "WSH @ MIA",
+  "tip": "2026-12-04T00:30Z",
+  "open": {
+   "total": 232.5,
+   "spread": "MIA -10.5",
+   "provider": "DraftKings",
+   "at": "2026-12-03T15:08:15.847Z"
+  }
+ },
+ "401910087": {
+  "label": "CLE @ CHI",
+  "tip": "2026-12-04T01:00Z",
+  "open": {
+   "total": 236.5,
+   "spread": "CLE -3.5",
+   "provider": "DraftKings",
+   "at": "2026-12-03T15:08:15.847Z"
+  }
+ },
+ "401910089": {
+  "label": "UTAH @ POR",
+  "tip": "2026-12-04T03:00Z",
+  "open": {
+   "total": 224.5,
+   "spread": "POR -10.5",
+   "provider": "DraftKings",
+   "at": "2026-12-03T15:08:15.847Z"
+  }
+ }
+}

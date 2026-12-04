@@ -1,0 +1,22 @@
+{
+ "401909450": {
+  "label": "PHI @ ATL",
+  "tip": "2026-12-05T00:00Z",
+  "open": {
+   "total": 227.5,
+   "spread": "PHI -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-04T09:11:10.852Z"
+  }
+ },
+ "401909451": {
+  "label": "SA @ DAL",
+  "tip": "2026-12-05T02:30Z",
+  "open": {
+   "total": 223.5,
+   "spread": "SA -8.5",
+   "provider": "DraftKings",
+   "at": "2026-12-04T09:11:10.852Z"
+  }
+ }
+}

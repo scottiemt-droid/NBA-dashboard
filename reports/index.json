@@ -226,5 +226,11 @@
     "file": "1558-morning.html",
     "label": "15:58 ET — Morning scan (flags only)",
     "summary": "27 flagged, parlay"
+  },
+  {
+    "date": "2026-12-05",
+    "file": "0926-morning.html",
+    "label": "09:26 ET — Morning scan (flags only)",
+    "summary": "18 flagged, parlay"
   }
 ]

@@ -1,0 +1,22 @@
+{
+ "401909452": {
+  "label": "BOS @ DET",
+  "tip": "2026-12-06T00:30Z",
+  "open": {
+   "total": 206.5,
+   "spread": "BOS -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-05T05:16:45.620Z"
+  }
+ },
+ "401909453": {
+  "label": "MEM @ POR",
+  "tip": "2026-12-06T03:00Z",
+  "open": {
+   "total": 224.5,
+   "spread": "POR -3.5",
+   "provider": "DraftKings",
+   "at": "2026-12-05T05:16:45.620Z"
+  }
+ }
+}

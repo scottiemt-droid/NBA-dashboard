@@ -17,7 +17,15 @@
    "spread": "UTAH -2.5",
    "provider": "DraftKings",
    "at": "2026-12-06T14:05:18.758Z"
-  }
+  },
+  "close": {
+   "total": 231.5,
+   "spread": "UTAH -2.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-06T21:17:17.129Z"
+  },
+  "closeMinsBeforeTip": 43,
+  "closeFinal": false
  },
  "401937098": {
   "label": "ORL @ CLE",

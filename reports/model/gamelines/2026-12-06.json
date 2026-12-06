@@ -35,7 +35,15 @@
    "spread": "CLE -1.5",
    "provider": "DraftKings",
    "at": "2026-12-06T14:05:18.758Z"
-  }
+  },
+  "close": {
+   "total": 221.5,
+   "spread": "CLE -1.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-06T22:19:50.339Z"
+  },
+  "closeMinsBeforeTip": 40,
+  "closeFinal": false
  },
  "401937099": {
   "label": "WSH @ NY",
@@ -45,7 +53,15 @@
    "spread": "NY -10.5",
    "provider": "DraftKings",
    "at": "2026-12-06T14:05:18.758Z"
-  }
+  },
+  "close": {
+   "total": 216.5,
+   "spread": "NY -9.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-06T22:19:50.339Z"
+  },
+  "closeMinsBeforeTip": 40,
+  "closeFinal": false
  },
  "401937100": {
   "label": "LAC @ MIN",

@@ -1,0 +1,42 @@
+{
+ "401937103": {
+  "label": "MIA @ IND",
+  "tip": "2026-12-08T00:00Z",
+  "open": {
+   "total": 236.5,
+   "spread": "IND -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-07T05:15:55.932Z"
+  }
+ },
+ "401937104": {
+  "label": "CHA @ TOR",
+  "tip": "2026-12-08T00:30Z",
+  "open": {
+   "total": 209.5,
+   "spread": "TOR -6.5",
+   "provider": "DraftKings",
+   "at": "2026-12-07T05:15:55.932Z"
+  }
+ },
+ "401937105": {
+  "label": "BKN @ CHI",
+  "tip": "2026-12-08T01:00Z",
+  "open": {
+   "total": 230.5,
+   "spread": "CHI -3.5",
+   "provider": "DraftKings",
+   "at": "2026-12-07T05:15:55.932Z"
+  }
+ },
+ "401937106": {
+  "label": "GS @ NO",
+  "tip": "2026-12-08T01:00Z",
+  "open": {
+   "total": 230.5,
+   "spread": "GS -3.5",
+   "provider": "DraftKings",
+   "at": "2026-12-07T05:15:55.932Z"
+  }
+ }
+}

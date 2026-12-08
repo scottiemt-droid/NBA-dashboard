@@ -1731,41 +1731,60 @@ date,run_at_et,phase,check,game_id,game,player_id,player,stat,side,line,threshol
 2026-12-06,2026-12-06 09:05,flag,morning,401937096,PHX @ HOU,4684740,Amen Thompson,ast,under,3.5,4,draftkings,1.880,-114,0.5413,0.4987,0.0427,0.0306,3,yes,no,0.50,,,,L,4
 2026-12-06,2026-12-06 09:05,flag,morning,401937102,SAC @ DEN,3138196,Cameron Johnson,pts,over,13.5,14,fanduel,2.000,+100,0.5722,0.4681,0.1042,0.0816,3,no,yes,1.00,,,,L,3
 2026-12-06,2026-12-06 09:05,flag,morning,401937096|401937098,PHX @ HOU + ORL @ CLE,,Miles Bridges 7+ REB | James Harden 3+ 3PM | Jaylon Tyson ≤1 3PM,parlay,,,,draftkings,10.897,+990,0.2284,,,,,yes,,0.50,401937096:4066383:reb:over:7;401937098:3992:tpm:over:3;401937098:4683747:tpm:under:2,,,W,8/4/1
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,3133603,Kelly Oubre Jr.,pts,over,12.5,13,fanduel,2.000,+100,0.9131,0.4681,0.4450,0.4238,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4709138,Brandin Podziemski,pts,over,15.5,16,fanduel,2.020,+102,0.7859,0.4628,0.3231,0.2753,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,3134908,Jakob Poeltl,ast,over,1.5,2,betmgm,1.710,-141,0.7867,0.5452,0.2415,0.2145,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4396909,Aaron Nesmith,reb,over,4.5,5,betmgm,2.250,+125,0.6698,0.4171,0.2527,0.2109,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,5101761,Mikel Brown Jr.,reb,under,2.5,3,fanduel,1.880,-114,0.7094,0.5000,0.2094,0.2068,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4396971,Naz Reid,pts,over,16.5,17,draftkings,1.930,-108,0.6757,0.4894,0.1863,0.1757,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,3032977,Giannis Antetokounmpo,reb,over,12.5,13,draftkings,1.910,-110,0.6748,0.4907,0.1841,0.1641,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,6475,Klay Thompson,reb,under,2.5,3,draftkings,1.690,-145,0.7370,0.5541,0.1829,0.1611,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,3135045,Grayson Allen,ast,over,2.5,3,betmgm,1.670,-149,0.7200,0.5570,0.1630,0.1478,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4066436,De'Anthony Melton,ast,over,2.5,3,betmgm,1.610,-164,0.7385,0.5829,0.1556,0.1468,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,5144091,Jeremiah Fears,ast,over,5.5,6,betmgm,1.710,-141,0.7097,0.5452,0.1645,0.1466,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,3064514,Julius Randle,reb,under,5.5,6,fanduel,2.160,+116,0.5972,0.4331,0.1641,0.1448,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,5101761,Mikel Brown Jr.,ast,under,4.5,5,betmgm,1.910,-110,0.6689,0.4893,0.1796,0.1409,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4395626,Tre Jones,ast,over,4.5,5,draftkings,1.780,-128,0.6828,0.5266,0.1562,0.1376,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,2990984,Buddy Hield,reb,under,4.5,5,betmgm,1.690,-145,0.7022,0.5481,0.1540,0.1300,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4871145,Josh Giddey,reb,over,6.5,7,betmgm,1.900,-111,0.6650,0.4906,0.1744,0.1265,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4395628,Zion Williamson,ast,over,3.5,4,draftkings,2.330,+133,0.5425,0.4026,0.1399,0.1258,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4017837,Ivica Zubac,pts,under,12.5,13,betmgm,1.800,-125,0.6445,0.5200,0.1245,0.1089,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4395626,Tre Jones,reb,over,2.5,3,betmgm,2.050,+105,0.5946,0.4548,0.1398,0.1039,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4711294,Matas Buzelis,reb,under,5.5,6,fanduel,1.760,-132,0.6418,0.5319,0.1099,0.1033,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,5144091,Jeremiah Fears,pts,over,16.5,17,draftkings,1.950,-105,0.5790,0.4828,0.0962,0.0937,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,6589,Draymond Green,pts,over,5.5,6,fanduel,2.000,+100,0.5763,0.4681,0.1082,0.0870,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4601025,Pelle Larsson,pts,over,9.5,10,draftkings,1.880,-114,0.5884,0.5013,0.0871,0.0777,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4066261,Bam Adebayo,reb,over,9.5,10,fanduel,1.890,-112,0.5736,0.4947,0.0789,0.0695,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,3135045,Grayson Allen,pts,over,12.5,13,betmgm,1.950,-105,0.5810,0.4800,0.1010,0.0690,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,5061589,Yves Missi,pts,over,5.5,6,fanduel,2.000,+100,0.5572,0.4681,0.0891,0.0586,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4395651,Coby White,ast,under,3.5,4,betmgm,2.100,+110,0.5111,0.4430,0.0682,0.0576,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4278104,Michael Porter Jr.,reb,under,7.5,8,draftkings,1.710,-141,0.6302,0.5464,0.0838,0.0543,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4433134,Scottie Barnes,pts,over,24.5,25,betmgm,1.950,-105,0.5717,0.4800,0.0917,0.0529,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4396971,Naz Reid,ast,over,2.5,3,betmgm,2.100,+110,0.5098,0.4430,0.0669,0.0471,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4395724,Immanuel Quickley,ast,over,6.5,7,fanduel,1.980,-102,0.5292,0.4720,0.0572,0.0399,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,3149673,Pascal Siakam,reb,under,6.5,7,draftkings,1.820,-122,0.5656,0.5147,0.0510,0.0390,3,yes,no,0.90,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4017837,Ivica Zubac,reb,over,10.5,11,fanduel,1.880,-114,0.5569,0.5000,0.0569,0.0369,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,3064514,Julius Randle,ast,over,4.5,5,fanduel,1.720,-139,0.6124,0.5426,0.0698,0.0364,3,yes,no,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4397688,Trey Murphy III,ast,over,2.5,3,fanduel,1.710,-141,0.5852,0.5464,0.0388,0.0338,3,yes,no,0.03,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,3134908,Jakob Poeltl,pts,over,9.5,10,draftkings,1.850,-118,0.6336,0.5093,0.1243,0.1229,3,no,yes,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4709138,Brandin Podziemski,ast,over,3.5,4,fanduel,1.780,-128,0.6566,0.5266,0.1300,0.0996,3,no,yes,1.00,,,,,
-2026-12-07,2026-12-07 12:05,flag,morning,401937103|401937106,MIA @ IND + GS @ NO,,Kelly Oubre Jr. 13+ PTS | Brandin Podziemski 16+ PTS | Aaron Nesmith 5+ REB,parlay,,,,fanduel,8.888,+789,0.5346,,,,,yes,,0.50,401937103:3133603:pts:over:13;401937106:4709138:pts:over:16;401937103:4396909:reb:over:5,,,,
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,3133603,Kelly Oubre Jr.,pts,over,12.5,13,fanduel,2.000,+100,0.9131,0.4681,0.4450,0.4238,3,yes,no,1.00,,,,W,16
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4709138,Brandin Podziemski,pts,over,15.5,16,fanduel,2.020,+102,0.7859,0.4628,0.3231,0.2753,3,yes,no,1.00,,,,L,12
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,3134908,Jakob Poeltl,ast,over,1.5,2,betmgm,1.710,-141,0.7867,0.5452,0.2415,0.2145,3,yes,no,1.00,,,,W,2
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4396909,Aaron Nesmith,reb,over,4.5,5,betmgm,2.250,+125,0.6698,0.4171,0.2527,0.2109,3,yes,no,1.00,,,,L,2
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,5101761,Mikel Brown Jr.,reb,under,2.5,3,fanduel,1.880,-114,0.7094,0.5000,0.2094,0.2068,3,yes,no,1.00,,,,W,1
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4396971,Naz Reid,pts,over,16.5,17,draftkings,1.930,-108,0.6757,0.4894,0.1863,0.1757,3,yes,no,1.00,,,,W,24
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,3032977,Giannis Antetokounmpo,reb,over,12.5,13,draftkings,1.910,-110,0.6748,0.4907,0.1841,0.1641,3,yes,no,1.00,,,,VOID,DNP
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,6475,Klay Thompson,reb,under,2.5,3,draftkings,1.690,-145,0.7370,0.5541,0.1829,0.1611,3,yes,no,1.00,,,,W,1
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,3135045,Grayson Allen,ast,over,2.5,3,betmgm,1.670,-149,0.7200,0.5570,0.1630,0.1478,3,yes,no,1.00,,,,W,3
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4066436,De'Anthony Melton,ast,over,2.5,3,betmgm,1.610,-164,0.7385,0.5829,0.1556,0.1468,3,yes,no,1.00,,,,W,3
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,5144091,Jeremiah Fears,ast,over,5.5,6,betmgm,1.710,-141,0.7097,0.5452,0.1645,0.1466,3,yes,no,1.00,,,,L,3
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,3064514,Julius Randle,reb,under,5.5,6,fanduel,2.160,+116,0.5972,0.4331,0.1641,0.1448,3,yes,no,1.00,,,,L,8
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,5101761,Mikel Brown Jr.,ast,under,4.5,5,betmgm,1.910,-110,0.6689,0.4893,0.1796,0.1409,3,yes,no,1.00,,,,W,3
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4395626,Tre Jones,ast,over,4.5,5,draftkings,1.780,-128,0.6828,0.5266,0.1562,0.1376,3,yes,no,1.00,,,,W,6
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,2990984,Buddy Hield,reb,under,4.5,5,betmgm,1.690,-145,0.7022,0.5481,0.1540,0.1300,3,yes,no,1.00,,,,W,1
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4871145,Josh Giddey,reb,over,6.5,7,betmgm,1.900,-111,0.6650,0.4906,0.1744,0.1265,3,yes,no,1.00,,,,VOID,DNP
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4395628,Zion Williamson,ast,over,3.5,4,draftkings,2.330,+133,0.5425,0.4026,0.1399,0.1258,3,yes,no,1.00,,,,L,3
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4017837,Ivica Zubac,pts,under,12.5,13,betmgm,1.800,-125,0.6445,0.5200,0.1245,0.1089,3,yes,no,1.00,,,,L,16
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4395626,Tre Jones,reb,over,2.5,3,betmgm,2.050,+105,0.5946,0.4548,0.1398,0.1039,3,yes,no,1.00,,,,W,5
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4711294,Matas Buzelis,reb,under,5.5,6,fanduel,1.760,-132,0.6418,0.5319,0.1099,0.1033,3,yes,no,1.00,,,,W,4
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,5144091,Jeremiah Fears,pts,over,16.5,17,draftkings,1.950,-105,0.5790,0.4828,0.0962,0.0937,3,yes,no,1.00,,,,L,14
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,6589,Draymond Green,pts,over,5.5,6,fanduel,2.000,+100,0.5763,0.4681,0.1082,0.0870,3,yes,no,1.00,,,,L,5
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4601025,Pelle Larsson,pts,over,9.5,10,draftkings,1.880,-114,0.5884,0.5013,0.0871,0.0777,3,yes,no,1.00,,,,W,14
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4066261,Bam Adebayo,reb,over,9.5,10,fanduel,1.890,-112,0.5736,0.4947,0.0789,0.0695,3,yes,no,1.00,,,,L,1
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,3135045,Grayson Allen,pts,over,12.5,13,betmgm,1.950,-105,0.5810,0.4800,0.1010,0.0690,3,yes,no,1.00,,,,W,13
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,5061589,Yves Missi,pts,over,5.5,6,fanduel,2.000,+100,0.5572,0.4681,0.0891,0.0586,3,yes,no,1.00,,,,L,2
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4395651,Coby White,ast,under,3.5,4,betmgm,2.100,+110,0.5111,0.4430,0.0682,0.0576,3,yes,no,1.00,,,,W,3
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,4278104,Michael Porter Jr.,reb,under,7.5,8,draftkings,1.710,-141,0.6302,0.5464,0.0838,0.0543,3,yes,no,1.00,,,,W,6
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4433134,Scottie Barnes,pts,over,24.5,25,betmgm,1.950,-105,0.5717,0.4800,0.0917,0.0529,3,yes,no,1.00,,,,W,54
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4396971,Naz Reid,ast,over,2.5,3,betmgm,2.100,+110,0.5098,0.4430,0.0669,0.0471,3,yes,no,1.00,,,,L,1
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,4395724,Immanuel Quickley,ast,over,6.5,7,fanduel,1.980,-102,0.5292,0.4720,0.0572,0.0399,3,yes,no,1.00,,,,W,10
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,3149673,Pascal Siakam,reb,under,6.5,7,draftkings,1.820,-122,0.5656,0.5147,0.0510,0.0390,3,yes,no,0.90,,,,W,1
+2026-12-07,2026-12-07 12:05,flag,morning,401937103,MIA @ IND,4017837,Ivica Zubac,reb,over,10.5,11,fanduel,1.880,-114,0.5569,0.5000,0.0569,0.0369,3,yes,no,1.00,,,,W,12
+2026-12-07,2026-12-07 12:05,flag,morning,401937105,BKN @ CHI,3064514,Julius Randle,ast,over,4.5,5,fanduel,1.720,-139,0.6124,0.5426,0.0698,0.0364,3,yes,no,1.00,,,,L,4
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4397688,Trey Murphy III,ast,over,2.5,3,fanduel,1.710,-141,0.5852,0.5464,0.0388,0.0338,3,yes,no,0.03,,,,L,2
+2026-12-07,2026-12-07 12:05,flag,morning,401937104,CHA @ TOR,3134908,Jakob Poeltl,pts,over,9.5,10,draftkings,1.850,-118,0.6336,0.5093,0.1243,0.1229,3,no,yes,1.00,,,,W,18
+2026-12-07,2026-12-07 12:05,flag,morning,401937106,GS @ NO,4709138,Brandin Podziemski,ast,over,3.5,4,fanduel,1.780,-128,0.6566,0.5266,0.1300,0.0996,3,no,yes,1.00,,,,L,1
+2026-12-07,2026-12-07 12:05,flag,morning,401937103|401937106,MIA @ IND + GS @ NO,,Kelly Oubre Jr. 13+ PTS | Brandin Podziemski 16+ PTS | Aaron Nesmith 5+ REB,parlay,,,,fanduel,8.888,+789,0.5346,,,,,yes,,0.50,401937103:3133603:pts:over:13;401937106:4709138:pts:over:16;401937103:4396909:reb:over:5,,,L,16/12/2
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,4845367,Stephon Castle,pts,over,16.5,17,fanduel,2.040,+104,0.7903,0.4632,0.3272,0.2996,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,5149077,Kingston Flemings,pts,under,7.5,8,draftkings,2.010,+101,0.6247,0.4697,0.1550,0.1432,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,4395630,Devin Vassell,ast,over,2.5,3,draftkings,1.960,-104,0.6211,0.4773,0.1438,0.1211,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,4845367,Stephon Castle,ast,over,6.5,7,draftkings,2.050,+105,0.6012,0.4562,0.1450,0.1158,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,4903027,Cedric Coward,ast,under,3.5,4,fanduel,1.780,-128,0.6516,0.5291,0.1225,0.1064,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,4251,Paul George,reb,under,5.5,6,fanduel,1.770,-130,0.6677,0.5330,0.1347,0.1008,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,4397183,Aaron Wiggins,reb,under,3.5,4,fanduel,2.020,+102,0.6027,0.4670,0.1357,0.1001,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,5037871,Dylan Harper,ast,over,4.5,5,fanduel,2.260,+126,0.5306,0.4175,0.1131,0.0964,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,5106262,Zuby Ejiofor,reb,under,3.5,4,betmgm,1.850,-118,0.6111,0.5067,0.1045,0.0897,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,4066259,De'Aaron Fox,ast,under,5.5,6,betmgm,1.910,-110,0.5900,0.4893,0.1007,0.0780,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,3078576,Derrick White,pts,under,12.5,13,draftkings,1.920,-109,0.5782,0.4907,0.0874,0.0742,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,4431680,Onyeka Okongwu,reb,over,7.5,8,fanduel,2.120,+112,0.5164,0.4450,0.0714,0.0602,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,4600663,Zach Edey,pts,under,8.5,9,draftkings,1.930,-108,0.5644,0.4881,0.0764,0.0402,3,yes,no,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,4278039,Nickeil Alexander-Walker,pts,over,19.5,20,fanduel,1.980,-102,0.7073,0.4762,0.2312,0.2113,3,no,yes,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,4433083,Cam Spencer,pts,over,16.5,17,fanduel,2.040,+104,0.5995,0.4632,0.1363,0.0995,3,no,yes,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,4433083,Cam Spencer,ast,over,6.5,7,draftkings,1.710,-141,0.6550,0.5476,0.1073,0.0892,3,no,yes,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,5149077,Kingston Flemings,reb,over,3.5,4,betmgm,2.050,+105,0.5352,0.4519,0.0833,0.0643,3,no,yes,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,4280151,Corey Kispert,pts,over,8.5,9,fanduel,1.960,-104,0.5601,0.4815,0.0786,0.0359,3,no,yes,1.00,,,,,
+2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,,Stephon Castle 17+ PTS | Stephon Castle 7+ AST | De'Aaron Fox ≤5 AST,parlay,,,,fanduel,7.440,+644,0.4914,,,,,yes,,0.50,401937080:4845367:pts:over:17;401937080:4845367:ast:over:7;401937080:4066259:ast:under:6,,,,

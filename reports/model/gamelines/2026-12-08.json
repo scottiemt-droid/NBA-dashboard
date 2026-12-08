@@ -7,7 +7,15 @@
    "spread": "BOS -5.5",
    "provider": "Draft Kings",
    "at": "2026-12-08T09:03:36.203Z"
-  }
+  },
+  "close": {
+   "total": 217.5,
+   "spread": "BOS -5.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-08T23:37:17.435Z"
+  },
+  "closeMinsBeforeTip": 23,
+  "closeFinal": false
  },
  "401937080": {
   "label": "SA @ MEM",

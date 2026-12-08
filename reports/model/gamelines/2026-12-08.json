@@ -1,0 +1,22 @@
+{
+ "401937079": {
+  "label": "BOS @ ATL",
+  "tip": "2026-12-09T00:00Z",
+  "open": {
+   "total": 216.5,
+   "spread": "BOS -5.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-08T09:03:36.203Z"
+  }
+ },
+ "401937080": {
+  "label": "SA @ MEM",
+  "tip": "2026-12-09T02:30Z",
+  "open": {
+   "total": 219.5,
+   "spread": "SA -8.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-08T09:03:36.203Z"
+  }
+ }
+}

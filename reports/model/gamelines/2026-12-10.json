@@ -1,0 +1,132 @@
+{
+ "401937107": {
+  "label": "NY @ CHA",
+  "tip": "2026-12-11T00:00Z",
+  "open": {
+   "total": 207.5,
+   "spread": "NY -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.146Z"
+  }
+ },
+ "401937108": {
+  "label": "CHI @ ORL",
+  "tip": "2026-12-11T00:00Z",
+  "open": {
+   "total": 220.5,
+   "spread": "ORL -7.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.146Z"
+  }
+ },
+ "401937109": {
+  "label": "IND @ WSH",
+  "tip": "2026-12-11T00:00Z",
+  "open": {
+   "total": 232.5,
+   "spread": "IND -5.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.146Z"
+  }
+ },
+ "401937110": {
+  "label": "NO @ BKN",
+  "tip": "2026-12-11T00:30Z",
+  "open": {
+   "total": 231.5,
+   "spread": "BKN -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ },
+ "401937111": {
+  "label": "CLE @ MIA",
+  "tip": "2026-12-11T00:30Z",
+  "open": {
+   "total": 235.5,
+   "spread": "MIA -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ },
+ "401937112": {
+  "label": "TOR @ MIL",
+  "tip": "2026-12-11T01:00Z",
+  "open": {
+   "total": 226.5,
+   "spread": "TOR -6.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ },
+ "401937113": {
+  "label": "OKC @ PHX",
+  "tip": "2026-12-11T02:00Z",
+  "open": {
+   "total": 220.5,
+   "spread": "OKC -3.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ },
+ "401937114": {
+  "label": "DEN @ GS",
+  "tip": "2026-12-11T03:00Z",
+  "open": {
+   "total": 231.5,
+   "spread": "DEN -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ },
+ "401937115": {
+  "label": "UTAH @ LAL",
+  "tip": "2026-12-11T03:00Z",
+  "open": {
+   "total": 222.5,
+   "spread": "LAL -6.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ },
+ "401937116": {
+  "label": "MIN @ SAC",
+  "tip": "2026-12-11T03:00Z",
+  "open": {
+   "total": 217.5,
+   "spread": "MIN -9.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ },
+ "401937117": {
+  "label": "HOU @ LAC",
+  "tip": "2026-12-11T03:30Z",
+  "open": {
+   "total": 221.5,
+   "spread": "HOU -8.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ },
+ "401938680": {
+  "label": "DET @ PHI",
+  "tip": "2026-12-11T00:00Z",
+  "open": {
+   "total": 214.5,
+   "spread": "PHI -5.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.146Z"
+  }
+ },
+ "401938765": {
+  "label": "POR @ DAL",
+  "tip": "2026-12-11T01:00Z",
+  "open": {
+   "total": 226.5,
+   "spread": "DAL -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-10T05:37:17.147Z"
+  }
+ }
+}

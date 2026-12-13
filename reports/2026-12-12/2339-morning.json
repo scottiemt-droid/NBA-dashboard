@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "runAt": "2026-12-12 23:39",
+  "phase": "morning",
+  "status": {
+    "board": {
+      "ok": true,
+      "detail": "8 games, 139 projected players, built from 356 completed box scores"
+    },
+    "odds": {
+      "ok": true,
+      "label": "",
+      "detail": "The Odds API, 9 NBA events listed"
+    },
+    "books": {
+      "FanDuel": {
+        "name": "FanDuel",
+        "games": 0
+      },
+      "DraftKings": {
+        "name": "DraftKings",
+        "games": 0
+      },
+      "BetMGM": {
+        "name": "BetMGM",
+        "games": 0
+      },
+      "Caesars": {
+        "name": "Caesars",
+        "games": 0
+      }
+    },
+    "quota": "451 credits remaining (used 49; 1 calls this run)",
+    "notes": [
+      "Budget mode (500-credit plan): 451 credits left, 20 days to reset → 22 credits/day; 0 already spent today. Morning = main lines for the board's flagged stats in its top-signal games; the 60-minute re-check is skipped; one 15-minute re-check pulls main + alt lines only for morning flags.",
+      "This run spent 0 credits.",
+      "No player props came back for any scoped game — no edges computed. Nothing is substituted (no game lines, no estimates)."
+    ],
+    "oddsGames": 0
+  },
+  "weights": {
+    "vt": 30,
+    "l5": 40,
+    "op": 30
+  },
+  "ranked": [],
+  "held": [],
+  "parlay": null,
+  "gaps": []
+}

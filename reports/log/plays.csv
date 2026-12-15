@@ -1788,3 +1788,17 @@ date,run_at_et,phase,check,game_id,game,player_id,player,stat,side,line,threshol
 2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,5149077,Kingston Flemings,reb,over,3.5,4,betmgm,2.050,+105,0.5352,0.4519,0.0833,0.0643,3,no,yes,1.00,,,,L,0
 2026-12-08,2026-12-08 18:37,flag,morning,401937079,BOS @ ATL,4280151,Corey Kispert,pts,over,8.5,9,fanduel,1.960,-104,0.5601,0.4815,0.0786,0.0359,3,no,yes,1.00,,,,W,11
 2026-12-08,2026-12-08 18:37,flag,morning,401937080,SA @ MEM,,Stephon Castle 17+ PTS | Stephon Castle 7+ AST | De'Aaron Fox ≤5 AST,parlay,,,,fanduel,7.440,+644,0.4914,,,,,yes,,0.50,401937080:4845367:pts:over:17;401937080:4845367:ast:over:7;401937080:4066259:ast:under:6,,,L,20/4/7
+2026-12-15,2026-12-15 12:41,flag,morning,401910115,SA @ CLE,4845367,Stephon Castle,ast,over,7.5,8,fanduel,2.000,+100,0.6245,0.4681,0.1564,0.1445,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910116,DEN @ POR,3138196,Cameron Johnson,ast,over,2.5,3,draftkings,2.470,+147,0.5294,0.3794,0.1500,0.1335,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910115,SA @ CLE,3908809,Donovan Mitchell,ast,over,4.5,5,betmgm,2.050,+105,0.6013,0.4548,0.1465,0.1186,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910116,DEN @ POR,3112335,Nikola Jokic,ast,over,8.5,9,fanduel,1.780,-128,0.6354,0.5266,0.1088,0.1007,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910116,DEN @ POR,4431767,Christian Braun,ast,over,2.5,3,draftkings,2.180,+118,0.5235,0.4308,0.0927,0.0893,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910116,DEN @ POR,4279888,Ja Morant,ast,under,6.5,7,draftkings,1.830,-120,0.6155,0.5133,0.1022,0.0875,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910115,SA @ CLE,3908809,Donovan Mitchell,pts,over,24.5,25,betmgm,1.910,-110,0.5928,0.4893,0.1035,0.0782,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910116,DEN @ POR,3138196,Cameron Johnson,pts,over,11.5,12,fanduel,1.980,-102,0.5574,0.4720,0.0854,0.0401,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910115,SA @ CLE,4432158,Evan Mobley,ast,over,3.5,4,betmgm,2.300,+130,0.4556,0.4057,0.0499,0.0389,3,yes,no,0.92,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910116,DEN @ POR,3936299,Jamal Murray,ast,over,5.5,6,fanduel,2.260,+126,0.4850,0.4145,0.0705,0.0331,3,yes,no,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910116,DEN @ POR,4279888,Ja Morant,pts,over,19.5,20,betmgm,1.870,-115,0.6501,0.5000,0.1501,0.1313,3,no,yes,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910115,SA @ CLE,5037871,Dylan Harper,ast,over,4.5,5,fanduel,1.830,-120,0.6044,0.5107,0.0937,0.0696,3,no,yes,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910115,SA @ CLE,5104157,Victor Wembanyama,ast,over,3.5,4,fanduel,2.180,+118,0.5274,0.4278,0.0996,0.0621,3,no,yes,1.00,,,,,
+2026-12-15,2026-12-15 12:41,flag,morning,401910116,DEN @ POR,,Cameron Johnson 3+ AST | Christian Braun 3+ AST | Cameron Johnson 12+ PTS,parlay,,,,fanduel,10.273,+927,0.2100,,,,,yes,,0.50,401910116:3138196:ast:over:3;401910116:4431767:ast:over:3;401910116:3138196:pts:over:12,,,,

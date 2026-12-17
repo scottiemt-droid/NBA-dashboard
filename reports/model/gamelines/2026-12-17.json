@@ -7,7 +7,15 @@
    "spread": "POR -2.5",
    "provider": "DraftKings",
    "at": "2026-12-17T10:43:30.163Z"
-  }
+  },
+  "close": {
+   "total": 227.5,
+   "spread": "POR -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-17T23:06:44.178Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910131": {
   "label": "DAL @ PHI",
@@ -17,7 +25,15 @@
    "spread": "PHI -7.5",
    "provider": "DraftKings",
    "at": "2026-12-17T10:43:30.163Z"
-  }
+  },
+  "close": {
+   "total": 223.5,
+   "spread": "PHI -7.5",
+   "provider": "DraftKings",
+   "at": "2026-12-17T23:06:44.179Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910132": {
   "label": "ATL @ DEN",

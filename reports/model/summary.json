@@ -1,258 +1,258 @@
 {
- "updated": "2026-12-17T23:06:44.259Z",
- "days": 36,
- "pending": 1,
- "playerGames": 4145,
- "dnp": 265,
+ "updated": "2026-12-18T09:40:33.758Z",
+ "days": 37,
+ "pending": 0,
+ "playerGames": 4192,
+ "dnp": 271,
  "byStat": {
   "pts": {
-   "n": 4145,
+   "n": 4192,
    "mae": 4.89,
    "bias": 0.31,
-   "meanActual": 12.16,
+   "meanActual": 12.17,
    "inputs": {
     "vt": {
-     "n": 3036,
-     "mae": 5.35,
+     "n": 3062,
+     "mae": 5.36,
      "bias": 0.55
     },
     "l5": {
-     "n": 3036,
+     "n": 3062,
      "mae": 4.92,
-     "bias": 0.27
+     "bias": 0.26
     },
     "op": {
-     "n": 3036,
+     "n": 3062,
      "mae": 4.94,
-     "bias": 0.25
+     "bias": 0.24
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
+    "n": 3062,
     "mae": 4.93
    }
   },
   "reb": {
-   "n": 4145,
+   "n": 4192,
    "mae": 2,
    "bias": 0.18,
    "meanActual": 4.53,
    "inputs": {
     "vt": {
-     "n": 3036,
+     "n": 3062,
      "mae": 2.27,
-     "bias": 0.27
+     "bias": 0.28
     },
     "l5": {
-     "n": 3036,
+     "n": 3062,
      "mae": 2.02,
-     "bias": 0.18
+     "bias": 0.19
     },
     "op": {
-     "n": 3036,
+     "n": 3062,
      "mae": 2.02,
      "bias": 0.18
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
+    "n": 3062,
     "mae": 2.02
    }
   },
   "ast": {
-   "n": 4145,
-   "mae": 1.45,
-   "bias": 0.07,
+   "n": 4192,
+   "mae": 1.46,
+   "bias": 0.06,
    "meanActual": 2.85,
    "inputs": {
     "vt": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.71,
      "bias": 0.04
     },
     "l5": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.5,
      "bias": 0.06
     },
     "op": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.52,
      "bias": 0.06
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
-    "mae": 1.49
+    "n": 3062,
+    "mae": 1.5
    }
   },
   "tpm": {
-   "n": 4145,
+   "n": 4192,
    "mae": 0.98,
    "bias": 0.04,
    "meanActual": 1.44,
    "inputs": {
     "vt": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.05,
-     "bias": 0.04
+     "bias": 0.03
     },
     "l5": {
-     "n": 3036,
-     "mae": 1.01,
+     "n": 3062,
+     "mae": 1,
      "bias": 0.04
     },
     "op": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.01,
-     "bias": 0.05
+     "bias": 0.04
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
+    "n": 3062,
     "mae": 1
    }
   },
   "stl": {
-   "n": 4145,
+   "n": 4192,
    "mae": 0.78,
    "bias": 0.04,
    "meanActual": 0.84,
    "inputs": {
     "vt": {
-     "n": 3036,
+     "n": 3062,
      "mae": 0.88,
      "bias": 0.08
     },
     "l5": {
-     "n": 3036,
+     "n": 3062,
      "mae": 0.8,
      "bias": 0.04
     },
     "op": {
-     "n": 3036,
-     "mae": 0.8,
+     "n": 3062,
+     "mae": 0.81,
      "bias": 0.03
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
+    "n": 3062,
     "mae": 0.8
    }
   },
   "blk": {
-   "n": 4145,
+   "n": 4192,
    "mae": 0.55,
    "bias": 0.03,
    "meanActual": 0.5,
    "inputs": {
     "vt": {
-     "n": 3036,
+     "n": 3062,
      "mae": 0.59,
      "bias": 0.03
     },
     "l5": {
-     "n": 3036,
+     "n": 3062,
      "mae": 0.57,
      "bias": 0.03
     },
     "op": {
-     "n": 3036,
-     "mae": 0.56,
+     "n": 3062,
+     "mae": 0.57,
      "bias": 0.03
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
+    "n": 3062,
     "mae": 0.56
    }
   },
   "fga": {
-   "n": 4145,
+   "n": 4192,
    "mae": 2.82,
    "bias": 0.23,
-   "meanActual": 9.42,
+   "meanActual": 9.43,
    "inputs": {
     "vt": {
-     "n": 3036,
-     "mae": 3.31,
-     "bias": 0.46
+     "n": 3062,
+     "mae": 3.32,
+     "bias": 0.47
     },
     "l5": {
-     "n": 3036,
+     "n": 3062,
      "mae": 2.86,
      "bias": 0.16
     },
     "op": {
-     "n": 3036,
+     "n": 3062,
      "mae": 2.89,
-     "bias": 0.16
+     "bias": 0.15
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
-    "mae": 2.88
+    "n": 3062,
+    "mae": 2.87
    }
   },
   "tpa": {
-   "n": 4145,
-   "mae": 1.59,
-   "bias": 0.14,
-   "meanActual": 4,
+   "n": 4192,
+   "mae": 1.6,
+   "bias": 0.13,
+   "meanActual": 4.01,
    "inputs": {
     "vt": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.89,
-     "bias": 0.15
+     "bias": 0.14
     },
     "l5": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.63,
      "bias": 0.14
     },
     "op": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.64,
      "bias": 0.15
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
+    "n": 3062,
     "mae": 1.62
    }
   },
   "fta": {
-   "n": 4145,
-   "mae": 1.82,
+   "n": 4192,
+   "mae": 1.81,
    "bias": 0.08,
    "meanActual": 2.55,
    "inputs": {
     "vt": {
-     "n": 3036,
+     "n": 3062,
      "mae": 2.1,
-     "bias": 0.05
+     "bias": 0.06
     },
     "l5": {
-     "n": 3036,
+     "n": 3062,
      "mae": 1.85,
-     "bias": 0.07
+     "bias": 0.08
     },
     "op": {
-     "n": 3036,
-     "mae": 1.85,
+     "n": 3062,
+     "mae": 1.84,
      "bias": 0.06
     }
    },
    "blendOnSameRows": {
-    "n": 3036,
-    "mae": 1.85
+    "n": 3062,
+    "mae": 1.84
    }
   }
  },
  "minutes": {
-  "n": 4145,
-  "mae": 4.63,
-  "bias": 0.69
+  "n": 4192,
+  "mae": 4.64,
+  "bias": 0.68
  },
  "bestInput": {
   "pts": "l5",
@@ -260,7 +260,7 @@
   "ast": "l5",
   "tpm": "l5",
   "stl": "l5",
-  "blk": "op"
+  "blk": "l5"
  },
  "weights": {
   "current": {
@@ -268,7 +268,7 @@
    "l5": 40,
    "op": 30
   },
-  "n": 3036,
+  "n": 3062,
   "threshold": 300,
   "currentLoss": 4,
   "suggested": {
@@ -276,38 +276,38 @@
    "l5": 60,
    "op": 20
   },
-  "suggestedLoss": 4,
+  "suggestedLoss": 3.99,
   "verdict": "Suggestion from the misses so far — move the sliders (or W_DEFAULT in js/ui.js) yourself if you agree."
  },
  "market": {
   "gameTotals": {
-   "n": 52,
+   "n": 54,
    "threshold": 100,
-   "modelMae": 11.9,
-   "closeMae": 11.5,
-   "modelMinusClose": 0.67,
+   "modelMae": 11.91,
+   "closeMae": 11.52,
+   "modelMinusClose": 0.64,
    "sideRecord": {
-    "decided": 52,
-    "modelSideWon": 28
+    "decided": 54,
+    "modelSideWon": 29
    },
    "openToCloseMoveTowardModel": {
-    "moved": 35,
-    "towardModel": 16
+    "moved": 37,
+    "towardModel": 18
    },
-   "verdict": "n=52 — too small to conclude anything (needs 100+)."
+   "verdict": "n=54 — too small to conclude anything (needs 100+)."
   },
   "playerLines": {
-   "n": 3525,
+   "n": 3592,
    "withClose": 520,
-   "projMae": 2.71,
-   "lineMae": 2.64,
-   "projMinusLine": 0.29,
+   "projMae": 2.7,
+   "lineMae": 2.63,
+   "projMinusLine": 0.28,
    "sideRecord": {
-    "decided": 3509,
-    "projSideWon": 1844
+    "decided": 3576,
+    "projSideWon": 1880
    },
    "note": "Lines come only from props the odds agent fetched (budget mode: a few stats per day), so this sample grows slowly.",
-   "verdict": "n=3525."
+   "verdict": "n=3592."
   }
  },
  "days_list": [
@@ -346,6 +346,7 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ]
 }

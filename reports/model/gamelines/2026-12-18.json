@@ -1,0 +1,122 @@
+{
+ "401910133": {
+  "label": "OKC @ CHA",
+  "tip": "2026-12-19T00:00Z",
+  "open": {
+   "total": 212.5,
+   "spread": "OKC -4.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910134": {
+  "label": "LAC @ MIA",
+  "tip": "2026-12-19T01:00Z",
+  "open": {
+   "total": 228.5,
+   "spread": "MIA -10.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910135": {
+  "label": "NY @ WSH",
+  "tip": "2026-12-19T00:00Z",
+  "open": {
+   "total": 219.5,
+   "spread": "NY -7.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910136": {
+  "label": "UTAH @ BOS",
+  "tip": "2026-12-19T00:30Z",
+  "open": {
+   "total": 222.5,
+   "spread": "BOS -12.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910137": {
+  "label": "ORL @ BKN",
+  "tip": "2026-12-19T00:30Z",
+  "open": {
+   "total": 216.5,
+   "spread": "ORL -3.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910138": {
+  "label": "CLE @ DET",
+  "tip": "2026-12-19T00:30Z",
+  "open": {
+   "total": 222.5,
+   "spread": "DET -1.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910139": {
+  "label": "GS @ TOR",
+  "tip": "2026-12-19T00:00Z",
+  "open": {
+   "total": 223.5,
+   "spread": "TOR -1.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910140": {
+  "label": "HOU @ MEM",
+  "tip": "2026-12-19T01:00Z",
+  "open": {
+   "total": 224.5,
+   "spread": "HOU -4.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910141": {
+  "label": "PHX @ MIL",
+  "tip": "2026-12-19T01:00Z",
+  "open": {
+   "total": 227.5,
+   "spread": "PHX -6.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910142": {
+  "label": "LAL @ MIN",
+  "tip": "2026-12-19T01:00Z",
+  "open": {
+   "total": 225.5,
+   "spread": "MIN -2.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910143": {
+  "label": "SAC @ NO",
+  "tip": "2026-12-19T01:00Z",
+  "open": {
+   "total": 233.5,
+   "spread": "NO -8.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ },
+ "401910144": {
+  "label": "CHI @ SA",
+  "tip": "2026-12-19T01:00Z",
+  "open": {
+   "total": 225.5,
+   "spread": "SA -13.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-18T09:40:33.555Z"
+  }
+ }
+}

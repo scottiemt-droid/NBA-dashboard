@@ -7,7 +7,15 @@
    "spread": "OKC -4.5",
    "provider": "Draft Kings",
    "at": "2026-12-18T09:40:33.555Z"
-  }
+  },
+  "close": {
+   "total": 211.5,
+   "spread": "OKC -3.5",
+   "provider": "DraftKings",
+   "at": "2026-12-18T23:06:51.030Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910134": {
   "label": "LAC @ MIA",
@@ -27,7 +35,15 @@
    "spread": "NY -7.5",
    "provider": "Draft Kings",
    "at": "2026-12-18T09:40:33.555Z"
-  }
+  },
+  "close": {
+   "total": 219.5,
+   "spread": "NY -8.5",
+   "provider": "DraftKings",
+   "at": "2026-12-18T23:06:51.030Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910136": {
   "label": "UTAH @ BOS",
@@ -67,7 +83,15 @@
    "spread": "TOR -1.5",
    "provider": "Draft Kings",
    "at": "2026-12-18T09:40:33.555Z"
-  }
+  },
+  "close": {
+   "total": 226.5,
+   "spread": "GS -2.5",
+   "provider": "DraftKings",
+   "at": "2026-12-18T23:06:51.030Z"
+  },
+  "closeMinsBeforeTip": 53,
+  "closeFinal": false
  },
  "401910140": {
   "label": "HOU @ MEM",

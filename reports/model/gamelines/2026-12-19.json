@@ -1,0 +1,42 @@
+{
+ "401910145": {
+  "label": "POR @ CHA",
+  "tip": "2026-12-19T23:00Z",
+  "open": {
+   "total": 212.5,
+   "spread": "POR -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-19T09:04:34.347Z"
+  }
+ },
+ "401910146": {
+  "label": "ORL @ ATL",
+  "tip": "2026-12-20T00:00Z",
+  "open": {
+   "total": 218.5,
+   "spread": "ATL -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-19T09:04:34.347Z"
+  }
+ },
+ "401910147": {
+  "label": "CHI @ DAL",
+  "tip": "2026-12-20T01:00Z",
+  "open": {
+   "total": 228.5,
+   "spread": "DAL -6.5",
+   "provider": "DraftKings",
+   "at": "2026-12-19T09:04:34.347Z"
+  }
+ },
+ "401910148": {
+  "label": "LAL @ DEN",
+  "tip": "2026-12-20T02:00Z",
+  "open": {
+   "total": 231.5,
+   "spread": "DEN -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-19T09:04:34.347Z"
+  }
+ }
+}

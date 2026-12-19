@@ -7,7 +7,15 @@
    "spread": "POR -4.5",
    "provider": "DraftKings",
    "at": "2026-12-19T09:04:34.347Z"
-  }
+  },
+  "close": {
+   "total": 213.5,
+   "spread": "POR -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-19T22:05:10.996Z"
+  },
+  "closeMinsBeforeTip": 55,
+  "closeFinal": false
  },
  "401910146": {
   "label": "ORL @ ATL",

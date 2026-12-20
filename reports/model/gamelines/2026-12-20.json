@@ -45,7 +45,15 @@
    "spread": "CLE -7.5",
    "provider": "DraftKings",
    "at": "2026-12-20T08:53:33.849Z"
-  }
+  },
+  "close": {
+   "total": 237.5,
+   "spread": "CLE -8.5",
+   "provider": "DraftKings",
+   "at": "2026-12-20T22:35:02.647Z"
+  },
+  "closeMinsBeforeTip": 25,
+  "closeFinal": false
  },
  "401910153": {
   "label": "SAC @ MIA",
@@ -55,7 +63,15 @@
    "spread": "MIA -13.5",
    "provider": "DraftKings",
    "at": "2026-12-20T08:53:33.849Z"
-  }
+  },
+  "close": {
+   "total": 232.5,
+   "spread": "MIA -14.5",
+   "provider": "DraftKings",
+   "at": "2026-12-20T22:35:02.647Z"
+  },
+  "closeMinsBeforeTip": 25,
+  "closeFinal": false
  },
  "401910154": {
   "label": "OKC @ ATL",

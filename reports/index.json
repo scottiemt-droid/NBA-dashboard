@@ -304,5 +304,11 @@
     "file": "1224-morning.html",
     "label": "12:24 ET — Morning scan (flags only)",
     "summary": "65 flagged, parlay"
+  },
+  {
+    "date": "2026-12-20",
+    "file": "1735-t-15.html",
+    "label": "17:35 ET — T-15 re-check",
+    "summary": "64 cleared, parlay"
   }
 ]

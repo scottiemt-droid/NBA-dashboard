@@ -7,7 +7,15 @@
    "spread": "BKN -3.5",
    "provider": "DraftKings",
    "at": "2026-12-20T08:53:33.849Z"
-  }
+  },
+  "close": {
+   "total": 224.5,
+   "spread": "BKN -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-20T19:13:29.470Z"
+  },
+  "closeMinsBeforeTip": 47,
+  "closeFinal": false
  },
  "401910150": {
   "label": "HOU @ TOR",

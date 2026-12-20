@@ -35,7 +35,15 @@
    "spread": "DAL -6.5",
    "provider": "DraftKings",
    "at": "2026-12-19T09:04:34.347Z"
-  }
+  },
+  "close": {
+   "total": 227.5,
+   "spread": "DAL -5.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-20T00:54:44.027Z"
+  },
+  "closeMinsBeforeTip": 5,
+  "closeFinal": true
  },
  "401910148": {
   "label": "LAL @ DEN",

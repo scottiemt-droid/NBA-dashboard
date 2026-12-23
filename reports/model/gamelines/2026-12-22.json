@@ -17,7 +17,15 @@
    "spread": "OKC -1.5",
    "provider": "Draft Kings",
    "at": "2026-12-22T12:20:03.059Z"
-  }
+  },
+  "close": {
+   "total": 217.5,
+   "spread": "DET -1.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-23T00:49:55.333Z"
+  },
+  "closeMinsBeforeTip": 10,
+  "closeFinal": true
  },
  "401910171": {
   "label": "DAL @ GS",

@@ -87,7 +87,15 @@
    "spread": "MEM -6.5",
    "provider": "DraftKings",
    "at": "2026-12-23T11:22:13.587Z"
-  }
+  },
+  "close": {
+   "total": 218.5,
+   "spread": "MEM -6.5",
+   "provider": "DraftKings",
+   "at": "2026-12-24T00:49:10.385Z"
+  },
+  "closeMinsBeforeTip": 11,
+  "closeFinal": true
  },
  "401910181": {
   "label": "MIN @ MIL",
@@ -97,7 +105,15 @@
    "spread": "MIN -10.5",
    "provider": "DraftKings",
    "at": "2026-12-23T11:22:13.587Z"
-  }
+  },
+  "close": {
+   "total": 227.5,
+   "spread": "MIN -11.5",
+   "provider": "DraftKings",
+   "at": "2026-12-24T00:49:10.385Z"
+  },
+  "closeMinsBeforeTip": 11,
+  "closeFinal": true
  },
  "401910182": {
   "label": "OKC @ NO",
@@ -107,7 +123,15 @@
    "spread": "NO -1.5",
    "provider": "DraftKings",
    "at": "2026-12-23T11:22:13.587Z"
-  }
+  },
+  "close": {
+   "total": 226.5,
+   "spread": "OKC -2.5",
+   "provider": "DraftKings",
+   "at": "2026-12-24T00:49:10.385Z"
+  },
+  "closeMinsBeforeTip": 11,
+  "closeFinal": true
  },
  "401910183": {
   "label": "IND @ PHX",

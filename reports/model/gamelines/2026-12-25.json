@@ -22,10 +22,10 @@
    "total": 226.5,
    "spread": "BOS -6.5",
    "provider": "DraftKings",
-   "at": "2026-12-25T18:49:38.216Z"
+   "at": "2026-12-25T19:19:27.100Z"
   },
-  "closeMinsBeforeTip": 40,
-  "closeFinal": false
+  "closeMinsBeforeTip": 11,
+  "closeFinal": true
  },
  "401909099": {
   "label": "PHI @ LAL",

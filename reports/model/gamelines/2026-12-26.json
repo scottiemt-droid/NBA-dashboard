@@ -7,7 +7,15 @@
    "spread": "POR -5.5",
    "provider": "DraftKings",
    "at": "2026-12-26T10:44:26.861Z"
-  }
+  },
+  "close": {
+   "total": 221.5,
+   "spread": "POR -7.5",
+   "provider": "DraftKings",
+   "at": "2026-12-26T17:44:19.483Z"
+  },
+  "closeMinsBeforeTip": 16,
+  "closeFinal": true
  },
  "401910188": {
   "label": "CHA @ ATL",

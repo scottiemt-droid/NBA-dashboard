@@ -45,7 +45,15 @@
    "spread": "MIN -5.5",
    "provider": "DraftKings",
    "at": "2026-12-25T11:14:57.059Z"
-  }
+  },
+  "close": {
+   "total": 223.5,
+   "spread": "MIN -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-26T00:30:03.109Z"
+  },
+  "closeMinsBeforeTip": 30,
+  "closeFinal": false
  },
  "401909101": {
   "label": "DEN @ GS",

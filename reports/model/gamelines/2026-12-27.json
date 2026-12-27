@@ -75,7 +75,15 @@
    "spread": "DET -3.5",
    "provider": "DraftKings",
    "at": "2026-12-27T10:38:49.383Z"
-  }
+  },
+  "close": {
+   "total": 219.5,
+   "spread": "DET -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-27T23:15:37.153Z"
+  },
+  "closeMinsBeforeTip": 44,
+  "closeFinal": false
  },
  "401910202": {
   "label": "ATL @ SA",
@@ -85,7 +93,15 @@
    "spread": "SA -5.5",
    "provider": "DraftKings",
    "at": "2026-12-27T10:38:49.383Z"
-  }
+  },
+  "close": {
+   "total": 217.5,
+   "spread": "SA -5.5",
+   "provider": "DraftKings",
+   "at": "2026-12-27T23:15:37.154Z"
+  },
+  "closeMinsBeforeTip": 44,
+  "closeFinal": false
  },
  "401910203": {
   "label": "IND @ DEN",

@@ -7,7 +7,15 @@
    "spread": "HOU -16.5",
    "provider": "DraftKings",
    "at": "2026-12-27T10:38:49.383Z"
-  }
+  },
+  "close": {
+   "total": 218.5,
+   "spread": "HOU -17.5",
+   "provider": "DraftKings",
+   "at": "2026-12-27T19:34:39.942Z"
+  },
+  "closeMinsBeforeTip": 55,
+  "closeFinal": false
  },
  "401910196": {
   "label": "WSH @ CLE",

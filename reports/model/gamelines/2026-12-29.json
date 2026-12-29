@@ -1,0 +1,92 @@
+{
+ "401910211": {
+  "label": "CHI @ ATL",
+  "tip": "2026-12-30T00:00Z",
+  "open": {
+   "total": 231.5,
+   "spread": "ATL -5.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ },
+ "401910212": {
+  "label": "ORL @ CHA",
+  "tip": "2026-12-30T00:00Z",
+  "open": {
+   "total": 204.5,
+   "spread": "CHA -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ },
+ "401910213": {
+  "label": "LAC @ IND",
+  "tip": "2026-12-30T00:00Z",
+  "open": {
+   "total": 224.5,
+   "spread": "IND -7.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ },
+ "401910214": {
+  "label": "MIA @ DAL",
+  "tip": "2026-12-30T01:00Z",
+  "open": {
+   "total": 232.5,
+   "spread": "MIA -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ },
+ "401910215": {
+  "label": "SA @ MEM",
+  "tip": "2026-12-30T01:00Z",
+  "open": {
+   "total": 217.5,
+   "spread": "SA -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ },
+ "401910216": {
+  "label": "MIL @ OKC",
+  "tip": "2026-12-30T01:00Z",
+  "open": {
+   "total": 224.5,
+   "spread": "OKC -12.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ },
+ "401910217": {
+  "label": "BKN @ POR",
+  "tip": "2026-12-30T03:00Z",
+  "open": {
+   "total": 221.5,
+   "spread": "POR -6.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ },
+ "401910218": {
+  "label": "PHI @ SAC",
+  "tip": "2026-12-30T03:00Z",
+  "open": {
+   "total": 227.5,
+   "spread": "PHI -8.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ },
+ "401910219": {
+  "label": "HOU @ LAL",
+  "tip": "2026-12-30T03:30Z",
+  "open": {
+   "total": 226.5,
+   "spread": "HOU -2.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T05:18:49.511Z"
+  }
+ }
+}

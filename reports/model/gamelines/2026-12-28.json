@@ -7,7 +7,15 @@
    "spread": "TOR -4.5",
    "provider": "Draft Kings",
    "at": "2026-12-28T12:43:25.556Z"
-  }
+  },
+  "close": {
+   "total": 223.5,
+   "spread": "TOR -4.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T00:08:30.315Z"
+  },
+  "closeMinsBeforeTip": 21,
+  "closeFinal": false
  },
  "401910208": {
   "label": "CLE @ BOS",
@@ -17,7 +25,15 @@
    "spread": "BOS -10.5",
    "provider": "Draft Kings",
    "at": "2026-12-28T12:43:25.556Z"
-  }
+  },
+  "close": {
+   "total": 221.5,
+   "spread": "BOS -9.5",
+   "provider": "DraftKings",
+   "at": "2026-12-29T00:08:30.315Z"
+  },
+  "closeMinsBeforeTip": 51,
+  "closeFinal": false
  },
  "401910209": {
   "label": "GS @ PHX",

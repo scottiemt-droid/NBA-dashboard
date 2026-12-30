@@ -67,7 +67,15 @@
    "spread": "POR -6.5",
    "provider": "DraftKings",
    "at": "2026-12-29T05:18:49.511Z"
-  }
+  },
+  "close": {
+   "total": 223.5,
+   "spread": "POR -9.5",
+   "provider": "DraftKings",
+   "at": "2026-12-30T02:18:03.713Z"
+  },
+  "closeMinsBeforeTip": 42,
+  "closeFinal": false
  },
  "401910218": {
   "label": "PHI @ SAC",
@@ -77,7 +85,15 @@
    "spread": "PHI -8.5",
    "provider": "DraftKings",
    "at": "2026-12-29T05:18:49.511Z"
-  }
+  },
+  "close": {
+   "total": 227.5,
+   "spread": "PHI -8.5",
+   "provider": "DraftKings",
+   "at": "2026-12-30T02:18:03.713Z"
+  },
+  "closeMinsBeforeTip": 42,
+  "closeFinal": false
  },
  "401910219": {
   "label": "HOU @ LAL",

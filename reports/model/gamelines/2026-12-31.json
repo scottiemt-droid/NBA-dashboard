@@ -17,7 +17,15 @@
    "spread": "ATL -10.5",
    "provider": "DraftKings",
    "at": "2026-12-31T12:34:54.710Z"
-  }
+  },
+  "close": {
+   "total": 228.5,
+   "spread": "ATL -11.5",
+   "provider": "DraftKings",
+   "at": "2026-12-31T19:58:25.542Z"
+  },
+  "closeMinsBeforeTip": 2,
+  "closeFinal": true
  },
  "401910228": {
   "label": "LAC @ CLE",
@@ -27,7 +35,15 @@
    "spread": "CLE -11.5",
    "provider": "DraftKings",
    "at": "2026-12-31T12:34:54.710Z"
-  }
+  },
+  "close": {
+   "total": 230.5,
+   "spread": "CLE -10.5",
+   "provider": "DraftKings",
+   "at": "2026-12-31T19:58:25.542Z"
+  },
+  "closeMinsBeforeTip": 2,
+  "closeFinal": true
  },
  "401910229": {
   "label": "ORL @ IND",
@@ -37,7 +53,15 @@
    "spread": "IND -2.5",
    "provider": "DraftKings",
    "at": "2026-12-31T12:34:54.710Z"
-  }
+  },
+  "close": {
+   "total": 216.5,
+   "spread": "IND -1.5",
+   "provider": "DraftKings",
+   "at": "2026-12-31T19:58:25.542Z"
+  },
+  "closeMinsBeforeTip": 2,
+  "closeFinal": true
  },
  "401910230": {
   "label": "DEN @ MIN",

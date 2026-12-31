@@ -71,7 +71,15 @@
    "spread": "DEN -2.5",
    "provider": "DraftKings",
    "at": "2026-12-31T12:34:54.710Z"
-  }
+  },
+  "close": {
+   "total": 229.5,
+   "spread": "DEN -1.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-31T20:32:15.883Z"
+  },
+  "closeMinsBeforeTip": 28,
+  "closeFinal": false
  },
  "401910231": {
   "label": "BKN @ SAC",

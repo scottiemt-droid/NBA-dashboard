@@ -37,7 +37,15 @@
    "spread": "PHX -3.5",
    "provider": "DraftKings",
    "at": "2026-12-30T11:55:18.706Z"
-  }
+  },
+  "close": {
+   "total": 221.5,
+   "spread": "PHX -3.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-31T01:46:11.347Z"
+  },
+  "closeMinsBeforeTip": 14,
+  "closeFinal": true
  },
  "401910224": {
   "label": "NY @ UTAH",
@@ -47,7 +55,15 @@
    "spread": "NY -5.5",
    "provider": "DraftKings",
    "at": "2026-12-30T11:55:18.706Z"
-  }
+  },
+  "close": {
+   "total": 224.5,
+   "spread": "NY -5.5",
+   "provider": "Draft Kings",
+   "at": "2026-12-31T01:46:11.347Z"
+  },
+  "closeMinsBeforeTip": 14,
+  "closeFinal": true
  },
  "401910225": {
   "label": "HOU @ GS",

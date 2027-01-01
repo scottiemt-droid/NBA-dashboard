@@ -400,5 +400,11 @@
     "file": "1458-morning.html",
     "label": "14:58 ET — Morning scan (flags only)",
     "summary": "59 flagged, parlay"
+  },
+  {
+    "date": "2027-01-01",
+    "file": "0814-morning.html",
+    "label": "08:14 ET — Morning scan (flags only)",
+    "summary": "22 flagged, parlay"
   }
 ]

@@ -119,6 +119,14 @@
    "spread": "NY -2.5",
    "provider": "DraftKings",
    "at": "2026-12-31T12:34:54.710Z"
-  }
+  },
+  "close": {
+   "total": 215.5,
+   "spread": "NY -1.5",
+   "provider": "Draft Kings",
+   "at": "2027-01-01T01:57:44.293Z"
+  },
+  "closeMinsBeforeTip": 2,
+  "closeFinal": true
  }
 }
